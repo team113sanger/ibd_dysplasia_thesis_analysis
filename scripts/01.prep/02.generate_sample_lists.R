@@ -93,12 +93,3 @@ all_ppat <- rbind(non_progressors, progressors) |>
   filter(one_per_patient == "Yes") |>
   select(sanger_dna_id, study_id)
 write_tsv(all_ppat, file.path(outdir, "all_one_ppat.list"))
-
-#### Summary table of all samples ####
-sample_summary <- meta |>
-  select(
-    study_id, sanger_dna_id, patient_id, group,
-    precursor_or_follow_up, grade_of_dysplasia, one_per_patient
-  ) |>
-  arrange(group, patient_id, precursor_or_follow_up, sanger_dna_id)
-write_tsv(sample_summary, file.path(outdir, "all_sample_summary.tsv"))
