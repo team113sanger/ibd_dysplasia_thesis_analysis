@@ -117,6 +117,15 @@ meta_edit <- meta_filtered |>
     TRUE ~ group
   ))
 
+# ------ Extra samples ------
+# Additional samples from patients with more than one lesion per group/timepoint
+extra_samples <- c(
+  "PD62065a", "PD62065e", "PD62068d", "PD62068e", "PD62075c", "PD62075e", "PD62083d", # non-prog follow up
+  "PD62064c", "PD62068a", "PD62068c", "PD62081c", # non-prog precursor
+  "PD62030c", "PD62036a", "PD62047g", "PD62048c", # prog follow up
+  "PD62031d", "PD62033c", "PD62041c" # prog precursor
+)
+
 # Add patient ID column
 meta_fin <- meta_edit |>
   mutate(patient_id = sub("([A-Za-z]+\\d+)[a-zA-Z]$", "\\1", sanger_dna_id)) |>
@@ -125,6 +134,7 @@ meta_fin <- meta_edit |>
     sanger_dna_id %in% c("PD62037c", "PD62037d") ~ paste0(patient_id, "x"),
     sanger_dna_id %in% c("PD62038c", "PD62038d") ~ paste0(patient_id, "x"),
     TRUE ~ patient_id
-  ))
+  )) |>
+  mutate(one_per_patient = if_else(sanger_dna_id %in% extra_samples, "No", "Yes"))
 
 write_tsv(meta_fin, "metadata/final_metadata_qc_pass.tsv")
