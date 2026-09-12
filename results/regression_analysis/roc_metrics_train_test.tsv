@@ -1,12 +1,12 @@
 Metric	Value
-Train AUC	0.6979166666666666
-Test AUC	0.75
-Threshold (train)	0.11004434730787144
-Sensitivity (train)	0.5
-1-Specificity (train)	0.125
-PPV (test)	0.8
-NPV (test)	0.6
-TP	4
-FP	1
-TN	3
-FN	2
+Train AUC	0.6534090909090909
+Test AUC	0.7777777777777778
+Threshold (train)	0.00584755277351183
+Sensitivity (train)	0.9090909090909091
+1-Specificity (train)	0.5625
+PPV (test)	0.625
+NPV (test)	0
+TP	5
+FP	3
+TN	0
+FN	1
