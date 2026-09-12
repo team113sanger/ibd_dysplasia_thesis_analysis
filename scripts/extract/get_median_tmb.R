@@ -3,7 +3,7 @@ library(dplyr)
 
 tmb <- read_tsv("data/variants/mutations_per_Mb.tsv", col_names = c("sample", "tmb")) |>
   left_join(read_tsv("metadata/final_metadata_qc_pass.tsv"), by = c("sample" = "sanger_dna_id")) |>
-  filter(sample %in% read_lines("metadata/sample_lists/all_one_ppat.list"))
+  filter(sample %in% (read_tsv("metadata/sample_lists/all_one_ppat.list") |> pull(sanger_dna_id)))
 
 # Median TMB for LGD Non-Progressors
 median_LGD_nonprog <- tmb |>
