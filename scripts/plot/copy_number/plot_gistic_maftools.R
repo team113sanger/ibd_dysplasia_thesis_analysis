@@ -28,7 +28,7 @@ pdf("plots/copy_number/gistic/fol_gistic_plot_2.pdf")
 gisticBubblePlot(gistic = fol.gistic)
 dev.off()
 
-pdf("plots/copy_number/gistic/gistic_plot.pdf", width = 6, height = 5)
+pdf("plots/copy_number/gistic/gistic_plot.pdf", width = 10, height = 7)
 par(mfrow=c(2,1))
 gisticChromPlot(gistic = pre.gistic, markBands = "all", ref.build = "hg38")
 gisticChromPlot(gistic = fol.gistic, markBands = "all", ref.build = "hg38")
