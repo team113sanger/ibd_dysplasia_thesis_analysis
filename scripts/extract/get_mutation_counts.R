@@ -2,7 +2,7 @@ library(readr)
 library(dplyr)
 
 # Read in data
-samples <- read_lines("metadata/sample_lists/all_one_ppat.list")
+samples <- read_tsv("metadata/sample_lists/all_one_ppat.list") |> pull(sanger_dna_id)
 meta <- read_tsv("metadata/final_metadata_qc_pass.tsv") |>
     select(sanger_dna_id, group, precursor_or_follow_up, grade_of_dysplasia) |>
     filter(sanger_dna_id %in% samples) |>
@@ -52,7 +52,7 @@ distinct_gene_counts
 mafPA_split <- mafPA_split |>
   filter(!(precursor_or_follow_up == "Follow up" & group == "Non-progressor"))
 
-mafPA_split |>     distinct(Tumor_Sample_Barcode, .keep_all = TRUE) |> count(grade_of_dysplasia)
+meta |>   filter(!(precursor_or_follow_up == "Follow up" & group == "Non-progressor")) |> count(grade_of_dysplasia)
 
 all_gene_counts <- mafPA_split |>
   filter(Hugo_Symbol %in% c("APC", "KRAS", "TP53")) |>
