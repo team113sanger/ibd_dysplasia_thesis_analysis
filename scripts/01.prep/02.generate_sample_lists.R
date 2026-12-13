@@ -93,3 +93,23 @@ all_ppat <- rbind(non_progressors, progressors) |>
   filter(one_per_patient == "Yes") |>
   select(sanger_dna_id, study_id)
 write_tsv(all_ppat, file.path(outdir, "all_one_ppat.list"))
+
+#### All patients, one sample per patient ####
+# For analyses that assume independent samples (e.g. DISCOVER mutual
+# exclusivity / co-occurrence). From the one-per-patient-per-timepoint set,
+# keep the most advanced lesion per patient: the follow-up if there is one,
+# otherwise the only sample (then highest grade, then sample ID as tie-breaks).
+# Independent lesions from the same patient (patient_id suffix "x") count as
+# the same patient.
+grade_rank <- c("Low grade" = 1, "High grade" = 2, "Adenocarcinoma" = 3)
+
+all_one_per_patient <- meta |>
+  filter(one_per_patient == "Yes") |>
+  mutate(patient = sub("x$", "", patient_id)) |>
+  arrange(patient,
+          desc(precursor_or_follow_up == "Follow up"),
+          desc(grade_rank[grade_of_dysplasia]),
+          sanger_dna_id) |>
+  distinct(patient, .keep_all = TRUE) |>
+  select(sanger_dna_id, study_id)
+write_tsv(all_one_per_patient, file.path(outdir, "all_one_per_patient.list"))

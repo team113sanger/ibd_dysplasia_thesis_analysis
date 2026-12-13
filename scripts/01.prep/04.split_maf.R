@@ -30,6 +30,13 @@ n_prog_fol_maf <- maf |>
   filter(Tumor_Sample_Barcode %in% n_prog_fol_list)
 write_tsv(n_prog_fol_maf, "data/variants/split_mafs/non_progressors_follow_ups.maf")
 
+# One sample per patient (most advanced lesion), e.g. for DISCOVER
+one_per_patient_list <- read_tsv("metadata/sample_lists/all_one_per_patient.list") |>
+  pull(sanger_dna_id)
+one_per_patient_maf <- maf |>
+  filter(Tumor_Sample_Barcode %in% one_per_patient_list)
+write_tsv(one_per_patient_maf, "data/variants/split_mafs/one_per_patient.maf")
+
 
 # TP53 (protein altering mutations)
 maf <- read_tsv("data/variants/7100_3235-filtered_mutations_matched_allTum_keepPA.maf")
