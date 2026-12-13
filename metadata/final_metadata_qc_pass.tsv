@@ -1,10 +1,10 @@
 study_id	sanger_dna_id	phenotype	precursor_or_follow_up	grade_of_dysplasia	diagnosis	ibd_diagnosis	disease_duration_to_first_dyaplastic_lesion	time_between_lesions	site	psc	family_history	pancolitis	sex	age	additional_info_of_note	group	site_general	patient_id	one_per_patient
-2CPA	PD62027a	T1	Precursor	Low grade	Low grade dysplasia in TVA	IBDU	39 years	4 years 3 months	Sigmoid	No	No	No	Female	71	MLH1 loss in adenocarcinoma	Progressor	Left colon	PD62027	Yes
-2CPB	PD62027c	T2	Follow up	Adenocarcinoma	Adenocarcinoma	IBDU	39 years	4 years 3 months	Sigmoid	No	No	No	Female	75	MLH1 loss in adenocarcinoma	Progressor	Left colon	PD62027	Yes
-3CPA	PD62028a	T1	Precursor	Low grade	Low grade dysplasia	IBDU	16 years	1 year	Transverse	Yes	No	Yes	Male	55	None	Progressor	Transverse colon	PD62028	Yes
-3CPB	PD62028c	T2	Follow up	High grade	High grade dysplasia	IBDU	16 years	1 year	Transverse	Yes	No	Yes	Male	56	None	Progressor	Transverse colon	PD62028	Yes
-4CPB	PD62029c	T2	Precursor	Low grade	Low grade dysplasia in TVA	IBDU	2 years	2 years 3 months	Caecum	No	No	No	Female	82	Sigmoid adenocarcinoma 2015	Progressor	Right colon	PD62029	Yes
-4CPC	PD62029d	T3	Follow up	High grade	High grade dysplasia ? Invasive in TVA (focal HG change on review)	IBDU	2 years	2 years 3 months	Caecum	No	No	No	Female	82	Sigmoid adenocarcinoma 2015	Progressor	Right colon	PD62029	Yes
+2CPA	PD62027a	T1	Precursor	Low grade	Low grade dysplasia in TVA	UC	39 years	4 years 3 months	Sigmoid	No	No	No	Female	71	MLH1 loss in adenocarcinoma	Progressor	Left colon	PD62027	Yes
+2CPB	PD62027c	T2	Follow up	Adenocarcinoma	Adenocarcinoma	UC	39 years	4 years 3 months	Sigmoid	No	No	No	Female	75	MLH1 loss in adenocarcinoma	Progressor	Left colon	PD62027	Yes
+3CPA	PD62028a	T1	Precursor	Low grade	Low grade dysplasia	UC	16 years	1 year	Transverse	Yes	No	Yes	Male	55	None	Progressor	Transverse colon	PD62028	Yes
+3CPB	PD62028c	T2	Follow up	High grade	High grade dysplasia	UC	16 years	1 year	Transverse	Yes	No	Yes	Male	56	None	Progressor	Transverse colon	PD62028	Yes
+4CPB	PD62029c	T2	Precursor	Low grade	Low grade dysplasia in TVA	UC	2 years	2 years 3 months	Caecum	No	No	No	Female	82	Sigmoid adenocarcinoma 2015	Progressor	Right colon	PD62029	Yes
+4CPC	PD62029d	T3	Follow up	High grade	High grade dysplasia ? Invasive in TVA (focal HG change on review)	UC	2 years	2 years 3 months	Caecum	No	No	No	Female	82	Sigmoid adenocarcinoma 2015	Progressor	Right colon	PD62029	Yes
 6CPA	PD62031a	T1	Precursor	Low grade	Low grade dysplasia	Crohn's	10 years	18 months	Sigmoid	No	No	No	Male	27	MLH1 positive in adenocarcinoma.  Recent review of historical biopsies favoured UC over Crohn's	Progressor	Left colon	PD62031	Yes
 6CPB	PD62031c	T2	Follow up	Adenocarcinoma	Adenocarcinoma (focal invasion)	Crohn's	10 years	18 months	Sigmoid	No	No	No	Male	28	MLH1 positive in adenocarcinoma.  Recent review of historical biopsies favoured UC over Crohn's	Progressor	Left colon	PD62031	Yes
 6CPC	PD62031d	T3	Precursor	Low grade	Low grade dysplasia (background)	Crohn's	10 years	18 months	Sigmoid	No	No	No	Male	28	MLH1 positive in adenocarcinoma.  Recent review of historical biopsies favoured UC over Crohn's	Progressor	Left colon	PD62031	No
@@ -16,13 +16,13 @@ study_id	sanger_dna_id	phenotype	precursor_or_follow_up	grade_of_dysplasia	diagn
 11CPA	PD62036a	T1	Follow up	Adenocarcinoma	Unknown	UC	24 years	5 years	Rectum	No	No	No	Male	67	Precursor block from different health board, not yet cut	Progressor	Rectum	PD62036	No
 11CPB	PD62036c	T2	Follow up	High grade	Tumour	UC	24 years	5 years	Rectum	No	No	No	Male	67	None	Progressor	Rectum	PD62036	Yes
 12CPA	PD62037a	T1	Precursor	Low grade	Low grade dysplasia	UC	29 years	1 year	Ascending	No	No	Yes	Male	44	2 separate progressed lesions	Progressor	Right colon	PD62037	Yes
-12CPB	PD62037c	T2	Precursor	Low grade	Low grade dysplasia	UC	29 years	4 months	Transverse	No	No	Yes	Male	44	2 separate progressed lesions	Progressor	Transverse colon	PD62037x	Yes
-12CPC	PD62037d	T3	Follow up	High grade	High grade dysplasia	UC	29 years	4 months	Transverse	No	No	Yes	Male	45	2 separate progressed lesions	Progressor	Transverse colon	PD62037x	Yes
+12CPB	PD62037c	T2	Precursor	Low grade	Low grade dysplasia	UC	29 years	4 months	Transverse	No	No	Yes	Male	44	2 separate progressed lesions	Progressor	Transverse colon	PD62037x	No
+12CPC	PD62037d	T3	Follow up	High grade	High grade dysplasia	UC	29 years	4 months	Transverse	No	No	Yes	Male	45	2 separate progressed lesions	Progressor	Transverse colon	PD62037x	No
 12CPD	PD62037e	T4	Follow up	High grade	High grade dysplasia	UC	29 years	1 year	Ascending	No	No	Yes	Male	45	2 separate progressed lesions	Progressor	Right colon	PD62037	Yes
-13CPA	PD62038a	T1	Precursor	Low grade	Low grade dysplasia	UC	14 years	1 year 3 months	Distal Ascending	No	No	Yes	Male	49	2 separate progressed lesions	Progressor	Right colon	PD62038	Yes
+13CPA	PD62038a	T1	Precursor	Low grade	Low grade dysplasia	UC	14 years	1 year 3 months	Distal Ascending	No	No	Yes	Male	49	2 separate progressed lesions	Progressor	Right colon	PD62038	No
 13CPB	PD62038c	T2	Precursor	Low grade	Low grade dysplasia in VA	UC	14 years	7 months	Proximal Ascending	No	No	Yes	Male	50	2 separate progressed lesions	Progressor	Right colon	PD62038x	Yes
 13CPC	PD62038d	T3	Follow up	Adenocarcinoma	Adenocarcinoma	UC	14 years	7 months	Proximal Ascending	No	No	Yes	Male	50	2 separate progressed lesions	Progressor	Right colon	PD62038x	Yes
-13CPD	PD62038e	T4	Follow up	Adenocarcinoma	Adenocarcinoma	UC	14 years	1 year 3 months	Distal Ascending	No	No	Yes	Male	50	2 separate progressed lesions	Progressor	Right colon	PD62038	Yes
+13CPD	PD62038e	T4	Follow up	Adenocarcinoma	Adenocarcinoma	UC	14 years	1 year 3 months	Distal Ascending	No	No	Yes	Male	50	2 separate progressed lesions	Progressor	Right colon	PD62038	No
 14CPA	PD62039a	T1	Precursor	Low grade	Low grade dysplasia in TVA	UC	11 years	9 months	Splenic Flexure	No	No	Yes	Female	71	None	Progressor	Transverse colon	PD62039	Yes
 14CPB	PD62039c	T2	Follow up	Adenocarcinoma	Adenocarcinoma	UC	11 years	9 months	Splenic Flexure	No	No	Yes	Female	71	None	Progressor	Transverse colon	PD62039	Yes
 15CPB	PD62040c	T1	Follow up	Adenocarcinoma	Unknown	UC	8 years	5 months	Rectum	No	No	No	Male	56	None	Progressor	Rectum	PD62040	Yes
@@ -33,10 +33,10 @@ study_id	sanger_dna_id	phenotype	precursor_or_follow_up	grade_of_dysplasia	diagn
 17CPB	PD62042c	T2	Follow up	Adenocarcinoma	Adenocaricnoma	UC	At least 14 years	2 years 1 month	Rectum	No	No	Yes	Female	75	None	Progressor	Rectum	PD62042	Yes
 18CPA	PD62043a	T1	Precursor	Low grade	Low grade dysplasia in TVA	UC	14 years	11 months	Rectum	No	No	No	Female	75	None	Progressor	Rectum	PD62043	Yes
 20CPA	PD62045a	T	Follow up	Adenocarcinoma	Adenocarcinoma	UC	Uncertain, 'longstanding disease'	? Previous biopsy from other health board	Hepatic Flexure	Yes	No	Yes	Male	40	Precursor block from different health board, not yet cut	Progressor	Transverse colon	PD62045	Yes
-20CPB	PD62045c	T	Follow up	High grade	High grade dysplasia	NA	NA	NA	NA	NA	NA	NA	Male	40	NA	Progressor	Other	PD62045	Yes
+20CPB	PD62045c	T	Follow up	High grade	High grade dysplasia	NA	NA	NA	NA	NA	NA	NA	Male	40	NA	Progressor	Other	PD62045	No
 21CPA	PD62046a	T1	Precursor	Low grade	Low grade dysplasia	UC	14 years	2 years 4 months	Rectum	No	No	No	Male	73	None	Progressor	Rectum	PD62046	Yes
 21CPB	PD62046c	T2	Follow up	High grade	High grade dysplasia	UC	14 years	2 years 4 months	Rectum	No	No	No	Male	75	None	Progressor	Rectum	PD62046	Yes
-22CPA	PD62047a	T1	Precursor	NOS	dysplasia in TA, not specified	UC	6 years	4 years	Sigmoid	No	No	Yes	Male	53	None	Progressor	Left colon	PD62047	Yes
+22CPA	PD62047a	T1	Precursor	Low grade	dysplasia in TA, not specified	UC	6 years	4 years	Sigmoid	No	No	Yes	Male	53	None	Progressor	Left colon	PD62047	Yes
 22CPH	PD62047g	T6	Follow up	High grade	Flat high grade dysplasia (focal)	UC	6 years	4 years	Rectum	No	No	Yes	Male	63	None	Progressor	Rectum	PD62047	No
 22CPI	PD62047h	T7	Follow up	High grade	High grade dysplasia in TVA ? Invasion	UC	6 years	4 years	Rectum	No	No	Yes	Male	64	None	Progressor	Rectum	PD62047	Yes
 24CPB-1	PD62048a	T1	Follow up	Adenocarcinoma	Adenocaricnoma in TVA	UC	2 years	3 months	Transverse	No	No	Yes	Male	66	This patient had adenocarcinoma arising in background of multiple adenomata - ? Get precursor from background, assess on review.	Progressor	Transverse colon	PD62048	Yes
@@ -48,7 +48,7 @@ study_id	sanger_dna_id	phenotype	precursor_or_follow_up	grade_of_dysplasia	diagn
 1CNPB	PD62052c	T2	Follow up	Low grade	Low grade	UC	13 years	2 years 1 month	Caecum	Yes	No	Yes	Male	47	None	Non-progressor	Right colon	PD62052	Yes
 2CNPA	PD62053a	T1	Precursor	Low grade	Moderate	UC	28 years	3 years 3months	Ascending	No	No	Yes	Male	58	None	Non-progressor	Right colon	PD62053	Yes
 2CNPC	PD62053c	T2	Follow up	Low grade	Low grade	UC	28 years	3 years 3months	Ascending	No	No	Yes	Male	61	None	Non-progressor	Right colon	PD62053	Yes
-3CNPA	PD62054a	T1	Precursor	NOS	NOS	Crohn's	32 years	11 months	Rectosigmoid	No	No	No	Female	57	None	Non-progressor	Left colon	PD62054	Yes
+3CNPA	PD62054a	T1	Precursor	Low grade	NOS	Crohn's	32 years	11 months	Rectosigmoid	No	No	No	Female	57	None	Non-progressor	Left colon	PD62054	Yes
 6CNPA	PD62057a	T1	Precursor	Low grade	Low grade	UC	30 years	4 years 4 months	Rectum	Unknown	Unknown	Unknown	Male	56	NA	Non-progressor	Rectum	PD62057	Yes
 6CNPB	PD62057c	T2	Follow up	Low grade	Low grade	UC	30 years	4 years 4 months	Rectum	Unknown	Unknown	Unknown	Male	61	NA	Non-progressor	Rectum	PD62057	Yes
 8CNPA	PD62058a	T1	Precursor	Low grade	Low grade dysplasia	UC	19 years	3 months	Transverse	No	No	Yes	Male	38	NA	Non-progressor	Transverse colon	PD62058	Yes
@@ -58,18 +58,18 @@ study_id	sanger_dna_id	phenotype	precursor_or_follow_up	grade_of_dysplasia	diagn
 14CNPA	PD62064a	T1	Precursor	Low grade	low grade*	UC	11 years	2 years 7 months	Transverse	No	No	Yes	Male	73	NA	Non-progressor	Transverse colon	PD62064	Yes
 14CNPB	PD62064c	T2	Precursor	Low grade	low grade**	UC	11 years	1 year 2 months	Caecum	No	No	Yes	Male	74	NA	Non-progressor	Right colon	PD62064	No
 14CNPC	PD62064d	T3	Follow up	Low grade	low grade*	UC	11 years	2 years 7 months	Transverse	No	No	Yes	Male	74	NA	Non-progressor	Transverse colon	PD62064	Yes
-15CNPB	PD62065a	T1	Follow up	NOS	NOS*	UC	14 years	1 year 5 months	Transverse	Yes	No	Yes	Male	68	NA	Non-progressor	Transverse colon	PD62065	No
+15CNPB	PD62065a	T1	Follow up	Low grade	NOS*	UC	14 years	1 year 5 months	Transverse	Yes	No	Yes	Male	68	NA	Non-progressor	Transverse colon	PD62065	No
 15CNPC	PD62065c	T2	Precursor	Low grade	low grade**	UC	14 years	2 months	Splenic Flexure	Yes	No	Yes	Male	78	NA	Non-progressor	Transverse colon	PD62065	Yes
-15CNPD	PD62065d	T3	Follow up	Low grade	low grade**	UC	14 years	2 months	Splenic Flexure	Yes	No	Yes	Male	78	NA	Non-progressor	Transverse colon	PD62065	Yes
-15CNPE-1	PD62065e	T4	Follow up	Low grade	low grade	UC	14 years	11 months	Splenic Flexure	Yes	No	Yes	Male	79	exclude	Non-progressor	Transverse colon	PD62065	No
+15CNPD	PD62065d	T3	Follow up	Low grade	low grade**	UC	14 years	2 months	Splenic Flexure	Yes	No	Yes	Male	78	NA	Non-progressor	Transverse colon	PD62065	No
+15CNPE-1	PD62065e	T4	Follow up	Low grade	low grade	UC	14 years	11 months	Splenic Flexure	Yes	No	Yes	Male	79	NA	Non-progressor	Transverse colon	PD62065	Yes
 16CNPA	PD62066a	T1	Precursor	Low grade	low grade	UC	20 years	2 years	Rectum	No	No	No	Female	70	NA	Non-progressor	Rectum	PD62066	Yes
 16CNPB	PD62066c	T2	Follow up	Low grade	low grade	UC	20 years	2 years	Rectum	No	No	No	Female	72	NA	Non-progressor	Rectum	PD62066	Yes
 17CNPA	PD62067a	T1	Precursor	Low grade	low grade	UC	40 years	1 year 5 months	Sigmoid	No	No	Yes	Female	59	NA	Non-progressor	Left colon	PD62067	Yes
 17CNPB	PD62067c	T2	Follow up	Low grade	low grade	UC	40 years	1 year 5 months	Sigmoid	No	No	Yes	Female	60	NA	Non-progressor	Left colon	PD62067	Yes
-18CNPA-1	PD62068a	T1	Precursor	NOS	NOS**	UC	16 years	4 months	Rectum	No	No	No	Female	79	NA	Non-progressor	Rectum	PD62068	No
+18CNPA-1	PD62068a	T1	Precursor	Low grade	NOS**	UC	16 years	4 months	Rectum	No	No	No	Female	79	NA	Non-progressor	Rectum	PD62068	No
 18CNPA-2	PD62068c	T2	Precursor	High grade	High grade*	UC	16 years	4 months	Rectum	No	No	No	Female	79	NA	Non-progressor	Rectum	PD62068	No
 18CNPC	PD62068f	T5	Precursor	Low grade	Low grade***	UC	16 years	1 year 3 months	Rectosigmoid	No	No	No	Female	73	NA	Non-progressor	Left colon	PD62068	Yes
-18CNPD	PD62068g	T6	Follow up	NOS	NOS***	UC	16 years	1 year 3 months	Rectosigmoid	No	No	No	Female	74	NA	Non-progressor	Left colon	PD62068	Yes
+18CNPD	PD62068g	T6	Follow up	Low grade	NOS***	UC	16 years	1 year 3 months	Rectosigmoid	No	No	No	Female	74	NA	Non-progressor	Left colon	PD62068	Yes
 21CNPC	PD62070d	T3	Follow up	Low grade	Low grade	UC	19 years	2 years 2 months	Descending	No	No	No	Male	72	NA	Non-progressor	Left colon	PD62070	Yes
 23CNPA	PD62072a	T1	Precursor	Low grade	Low grade	UC	35 years	8 months	Transverse	No	No	Yes	Male	77	NA	Non-progressor	Transverse colon	PD62072	Yes
 24CNPA	PD62073a	T	Precursor	Low grade	Low grade	UC	28 years	3 months	Transverse	No	No	Yes	Female	48	NA	Non-progressor	Transverse colon	PD62073	Yes
@@ -86,7 +86,7 @@ study_id	sanger_dna_id	phenotype	precursor_or_follow_up	grade_of_dysplasia	diagn
 32CNPA	PD62080a	T1	Precursor	Low grade	Low grade	UC	5 years	4 years 7 months	Rectum	No	No	No	Male	43	NA	Non-progressor	Rectum	PD62080	Yes
 32CNPB	PD62080c	T2	Follow up	Low grade	Low grade	UC	5 years	4 years 7 months	Rectum	No	No	No	Male	47	NA	Non-progressor	Rectum	PD62080	Yes
 33CNPA-1	PD62081a	T1	Precursor	Low grade	low grade**	UC	14 years	2 months	Descending	No	No	No	Male	60	NA	Non-progressor	Left colon	PD62081	Yes
-33CNPA-2	PD62081c	T2	Precursor	NOS	NOS*	UC	14 years	2 months	Rectum	No	No	No	Male	60	NA	Non-progressor	Rectum	PD62081	No
-35CNPB	PD62083c	T2	Follow up	Low grade	Low grade	UC	3 years	1 year	Caecum	No	No	Yes	Male	43	NA	Non-progressor	Right colon	PD62083	Yes
-35CNPC	PD62083d	T3	Follow up	Low grade	Low grade	UC	3 years	5 years 2 months	Caecum	No	No	Yes	Male	47	NA	Non-progressor	Right colon	PD62083	No
+33CNPA-2	PD62081c	T2	Precursor	Low grade	NOS*	UC	14 years	2 months	Rectum	No	No	No	Male	60	NA	Non-progressor	Rectum	PD62081	No
+35CNPB	PD62083c	T2	Precursor	Low grade	Low grade	UC	3 years	1 year	Caecum	No	No	Yes	Male	43	NA	Non-progressor	Right colon	PD62083	Yes
+35CNPC	PD62083d	T3	Follow up	Low grade	Low grade	UC	3 years	5 years 2 months	Caecum	No	No	Yes	Male	47	NA	Non-progressor	Right colon	PD62083	Yes
 36CNPA	PD62084a	T1	Precursor	Low grade	Low grade	UC	20 years	3 years 4 months	Sigmoid	No	No	No	Female	72	NA	Non-progressor	Left colon	PD62084	Yes

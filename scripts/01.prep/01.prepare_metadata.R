@@ -51,16 +51,17 @@ meta_tidy <- meta_pass |>
   mutate(grade_of_dysplasia = case_when(
     str_detect(grade_of_dysplasia, regex("low grade", ignore_case = TRUE)) ~ "Low grade",
     str_detect(grade_of_dysplasia, regex("LG", ignore_case = TRUE)) ~ "Low grade",
-    str_detect(grade_of_dysplasia, regex("NOS", ignore_case = TRUE)) ~ "NOS",
+    str_detect(grade_of_dysplasia, regex("NOS", ignore_case = TRUE)) ~ "Low grade", # NOS treated as LGD (matches ibd_manuscript_figures)
     str_detect(grade_of_dysplasia, regex("high grade", ignore_case = TRUE)) ~ "High grade",
     str_detect(grade_of_dysplasia, regex("adenocarcinoma", ignore_case = TRUE)) ~ "Adenocarcinoma",
     str_detect(grade_of_dysplasia, regex("adenocaricnoma", ignore_case = TRUE)) ~ "Adenocarcinoma",
     str_detect(grade_of_dysplasia, regex("moderate", ignore_case = TRUE)) ~ "Low grade", # Check later is okay 
-    str_detect(grade_of_dysplasia, regex("not specified", ignore_case = TRUE)) ~ "NOS", #Check this is correct
+    str_detect(grade_of_dysplasia, regex("not specified", ignore_case = TRUE)) ~ "Low grade", # NOS treated as LGD
     TRUE ~ grade_of_dysplasia
   )) |>
   mutate(ibd_diagnosis = case_when(
     str_detect(ibd_diagnosis, regex("crohn'?s", ignore_case = TRUE)) ~ "Crohn's",
+    ibd_diagnosis == "IBDU" ~ "UC", # IBDU grouped with UC (matches ibd_manuscript_figures)
     TRUE ~ ibd_diagnosis
   )) |>
   mutate(
@@ -109,7 +110,12 @@ meta_edit <- meta_filtered |>
   mutate(precursor_or_follow_up = case_when(
     sanger_dna_id == "PD62064d" ~ "Follow up",
     sanger_dna_id == "PD62064c" ~ "Precursor",
+    sanger_dna_id == "PD62083c" ~ "Precursor", # paired with PD62083d
     TRUE ~ precursor_or_follow_up
+  )) |>
+  # PD62065e no longer excluded (now the PD62065 follow up, replacing PD62065d)
+  mutate(additional_info_of_note = if_else(
+    sanger_dna_id == "PD62065e", NA_character_, additional_info_of_note
   )) |>
   # Move high grade sample in NP to P 
   mutate(group = case_when(
@@ -119,11 +125,17 @@ meta_edit <- meta_filtered |>
 
 # ------ Extra samples ------
 # Additional samples from patients with more than one lesion per group/timepoint
+# Kept in sync with ibd_manuscript_figures/metadata/sample_lists/all_one_ppat.list
+# (one lesion per patient per timepoint; extras are in all_multi_lesion.list)
 extra_samples <- c(
-  "PD62065a", "PD62065e", "PD62068d", "PD62068e", "PD62075c", "PD62075e", "PD62083d", # non-prog follow up
+  "PD62065a", "PD62065d", "PD62068d", "PD62068e", "PD62075c", "PD62075e", # non-prog follow up
   "PD62064c", "PD62068a", "PD62068c", "PD62081c", # non-prog precursor
   "PD62030c", "PD62036a", "PD62047g", "PD62048c", # prog follow up
-  "PD62031d", "PD62033c", "PD62041c" # prog precursor
+  "PD62031d", "PD62033c", "PD62041c", # prog precursor
+  # Second independent lesions (display only, not used for stats)
+  "PD62037c", "PD62037d", # PD62037x lesion
+  "PD62038a", "PD62038e", # PD62038 lesion (PD62038x c/d kept)
+  "PD62045c" # second PD62045 follow up
 )
 
 # Add patient ID column

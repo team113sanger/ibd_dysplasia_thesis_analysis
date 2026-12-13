@@ -3,16 +3,13 @@ library(dplyr)
 
 metadata <- read_tsv("metadata/final_metadata_qc_pass.tsv")
 
+# One lesion per patient per timepoint (extra lesions flagged in 01.prepare_metadata.R)
+# Matches ibd_manuscript_figures/metadata/sample_lists/sample_pairs.list
 sample_pairs <- metadata |>
+  filter(one_per_patient == "Yes") |>
   group_by(patient_id) |>
   filter(all(c("Precursor", "Follow up") %in% precursor_or_follow_up)) |>
-  ungroup() |>
-  # Remove extra cases from the same patient
-  filter(!sanger_dna_id %in% c(
-    "PD62030c", "PD62031d", "PD62033c", "PD62041c", "PD62047g",
-    "PD62064c", "PD62065a", "PD62065e", "PD62068a", "PD62068c",
-    "PD62068d", "PD62068e", "PD62075c", "PD62075e"
-  ))
+  ungroup()
 
 write_tsv(sample_pairs, "metadata/sample_pairs.tsv")
 
