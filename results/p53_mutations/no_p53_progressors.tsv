@@ -1,0 +1,16 @@
+sanger_dna_id	study_id	precursor_or_follow_up	grade_of_dysplasia
+PD62027a	2CPA	Precursor	Low grade
+PD62027c	2CPB	Follow up	Adenocarcinoma
+PD62029c	4CPB	Precursor	Low grade
+PD62029d	4CPC	Follow up	High grade
+PD62031a	6CPA	Precursor	Low grade
+PD62031c	6CPB	Follow up	Adenocarcinoma
+PD62033a	8CPA	Precursor	Low grade
+PD62033d	8CPC	Follow up	High grade
+PD62034a	9CPA	Precursor	Low grade
+PD62037a	12CPA	Precursor	Low grade
+PD62038c	13CPB	Precursor	Low grade
+PD62038d	13CPC	Follow up	Adenocarcinoma
+PD62045a	20CPA	Follow up	Adenocarcinoma
+PD62047a	22CPA	Precursor	Low grade
+PD62048a	24CPB-1	Follow up	Adenocarcinoma
