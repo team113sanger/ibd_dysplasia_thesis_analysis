@@ -2,8 +2,8 @@ library(readr)
 library(dplyr)
 library(tidyr)
 
-broad_gistic_pre <- read_tsv("data/copy_number/gistic/prog_pre/MIN_0/broad_significance_results.txt")
-broad_gistic_fol <- read_tsv("data/copy_number/gistic/prog_fol/MIN_0/broad_significance_results.txt")
+broad_gistic_pre <- read_tsv("data/copy_number/gistic/prog_pre/broad_significance_results.txt")
+broad_gistic_fol <- read_tsv("data/copy_number/gistic/prog_fol/broad_significance_results.txt")
 
 sig_table <- broad_gistic_pre |>
   pivot_longer(

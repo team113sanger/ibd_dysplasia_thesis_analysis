@@ -1,0 +1,3 @@
+gistic_name	gistic_peak	residual.q.values	chrom	start	end	gistic_call	difficult_frac	peak_size	ascat_agree	ascat_disagree	concordance	qc_status	qc_and_max_10Mb	samples
+Amplification Peak 1	chr5:140833238-141105139	0.12916	chr5	140833238	141105139	gain	0.181955932490134	271901	2	0	1	FAIL	FAIL	PD62070d,PD62075d
+Amplification Peak 2	chr14:22478826-22493022	0.0097844	chr14	22478826	22493022	gain	0.0533248802479572	14196	3	1	0.75	FAIL	FAIL	PD62060c,PD62076c,PD62079c,PD62080c

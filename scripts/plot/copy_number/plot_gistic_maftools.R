@@ -1,10 +1,10 @@
 library(maftools)
 
 pre.gistic = readGistic(
-    gisticAllLesionsFile = "data/copy_number/gistic/prog_pre/MIN_0/all_lesions.conf_95.txt",
-    gisticAmpGenesFile = "data/copy_number/gistic/prog_pre/MIN_0/amp_genes.conf_95.txt",
-    gisticDelGenesFile = "data/copy_number/gistic/prog_pre/MIN_0/del_genes.conf_95.txt",
-    gisticScoresFile = "data/copy_number/gistic/prog_pre/MIN_0/scores.gistic")
+    gisticAllLesionsFile = "data/copy_number/gistic/prog_pre/all_lesions.conf_95.txt",
+    gisticAmpGenesFile = "data/copy_number/gistic/prog_pre/amp_genes.conf_95.txt",
+    gisticDelGenesFile = "data/copy_number/gistic/prog_pre/del_genes.conf_95.txt",
+    gisticScoresFile = "data/copy_number/gistic/prog_pre/scores.gistic")
 
 pdf("plots/copy_number/gistic/pre_gistic_plot.pdf", width = 7, height = 4)
 gisticChromPlot(gistic = pre.gistic, markBands = "all", ref.build = "hg38")
@@ -15,10 +15,10 @@ gisticBubblePlot(gistic = pre.gistic)
 dev.off()
 
 fol.gistic = readGistic(
-    gisticAllLesionsFile = "data/copy_number/gistic/prog_fol/MIN_0/all_lesions.conf_95.txt",
-    gisticAmpGenesFile = "data/copy_number/gistic/prog_fol/MIN_0/amp_genes.conf_95.txt",
-    gisticDelGenesFile = "data/copy_number/gistic/prog_fol/MIN_0/del_genes.conf_95.txt",
-    gisticScoresFile = "data/copy_number/gistic/prog_fol/MIN_0/scores.gistic")
+    gisticAllLesionsFile = "data/copy_number/gistic/prog_fol/all_lesions.conf_95.txt",
+    gisticAmpGenesFile = "data/copy_number/gistic/prog_fol/amp_genes.conf_95.txt",
+    gisticDelGenesFile = "data/copy_number/gistic/prog_fol/del_genes.conf_95.txt",
+    gisticScoresFile = "data/copy_number/gistic/prog_fol/scores.gistic")
 
 pdf("plots/copy_number/gistic/fol_gistic_plot.pdf", width = 7, height = 4)
 gisticChromPlot(gistic = fol.gistic, markBands = "all", ref.build = "hg38")

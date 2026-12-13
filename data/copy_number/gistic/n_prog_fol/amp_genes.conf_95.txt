@@ -1,0 +1,23 @@
+cytoband	14q11.2	5q31.3	
+q value	0.0097844	0.12916	
+residual q value	0.0097844	0.12916	
+wide peak boundaries	chr14:22478826-22493022	chr5:140833238-141105139	
+genes in wide peak	[DAD1]	PCDHA9	
+		PCDHB1	
+		PCDHB3	
+		PCDHB2	
+		PCDHAC2	
+		PCDHAC1	
+		PCDHA13	
+		PCDHA12	
+		PCDHA11	
+		PCDHA10	
+		PCDHA8	
+		PCDHA7	
+		PCDHA6	
+		PCDHA5	
+		PCDHA4	
+		PCDHA3	
+		PCDHA2	
+		PCDHA1	
+		LOC101926905	

@@ -1,0 +1,31 @@
+cytoband	8q24.21	14q11.2	
+q value	0.01332	0.02034	
+residual q value	0.01332	0.02034	
+wide peak boundaries	chr8:125426699-129759393	chr14:22124031-22490614	
+genes in wide peak	MYC	[DAD1]	
+	POU5F1B		
+	PVT1		
+	TRIB1		
+	GSDMC		
+	CCDC26		
+	FAM84B		
+	TMEM75		
+	CASC8		
+	LINC00977		
+	LINC00861		
+	CASC11		
+	MIR1205		
+	MIR1206		
+	MIR1207		
+	MIR1204		
+	MIR1208		
+	MIR3686		
+	CCAT1		
+	PCAT1		
+	CCAT2		
+	PRNCR1		
+	LOC101927657		
+	LINC00824		
+	CASC21		
+	CASC19		
+	PCAT2		
