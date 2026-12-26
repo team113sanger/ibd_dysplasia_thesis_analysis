@@ -120,7 +120,8 @@ bottom_anno <- HeatmapAnnotation(
       "Left colon"  = "#7375B5",
       "Transverse colon" = "#919C4C",
       "Right colon" = "#F5C04A",
-      "Rectum" = "#E68C7C"
+      "Rectum" = "#E68C7C",
+      "Other" = "#B3B3B3"
     )
   ),
   gap = unit(c(1, 1, 1), "mm"),
