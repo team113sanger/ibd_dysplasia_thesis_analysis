@@ -4,7 +4,7 @@ library(ggplot2)
 library(stringr)
 library(ggpubr)
 
-sample_list <- read_lines("metadata/sample_lists/all_one_ppat.list")
+sample_list <- read_tsv("metadata/sample_lists/all_one_ppat.list", show_col_types = FALSE)$sanger_dna_id
 meta <- read_tsv("metadata/final_metadata_qc_pass.tsv") |>
             mutate(patient_id = str_remove(sanger_dna_id, "[a-z]$")) |> #keep to remove multiple lesions per patient
             filter(sanger_dna_id %in% sample_list) |>

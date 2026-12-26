@@ -6,7 +6,7 @@ library(patchwork)
 maf <- read_tsv("data/variants/7100_3235-filtered_mutations_matched_allTum_keep.maf")
 #maf <- read_tsv("data/variants/7100_3235-filtered_mutations_matched_allTum_keepPA.maf")
 meta <- read_tsv("metadata/final_metadata_qc_pass.tsv")
-sample_list <- read_lines("metadata/sample_lists/all_one_ppat.list")
+sample_list <- read_tsv("metadata/sample_lists/all_one_ppat.list", show_col_types = FALSE)$sanger_dna_id
 
 # 1. Clean metadata
 meta_clean <- meta %>%

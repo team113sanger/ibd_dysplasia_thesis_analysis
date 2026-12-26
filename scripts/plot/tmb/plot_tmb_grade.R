@@ -3,7 +3,7 @@ library(dplyr)
 library(ggplot2)
 library(ggpubr)
 
-samples <- read_lines("metadata/sample_lists/all_one_ppat.list")
+samples <- read_tsv("metadata/sample_lists/all_one_ppat.list", show_col_types = FALSE)$sanger_dna_id
 metadata <- read_tsv("metadata/final_metadata_qc_pass.tsv") |>
   filter(sanger_dna_id %in% samples)
 

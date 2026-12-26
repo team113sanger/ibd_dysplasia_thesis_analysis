@@ -19,7 +19,7 @@ CN_PROP <- "data/copy_number/proportions/all_cn_props.tsv"
 
 ######## Read in data ########
 maf <- read_tsv(MAF_PATH)
-sample_list <- read_lines(SAMPLE_LIST_PATH) 
+sample_list <- read_tsv(SAMPLE_LIST_PATH, show_col_types = FALSE)$sanger_dna_id 
 metadata <- read_tsv(METADATA_PATH)
 tmb <- read_tsv(TMB_PATH, col_names = FALSE) |>
   filter(X1 %in% sample_list)

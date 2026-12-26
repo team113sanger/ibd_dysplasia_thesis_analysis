@@ -7,7 +7,7 @@ library(patchwork)
 
 maf <- read_tsv("data/variants/7100_3235-filtered_mutations_matched_allTum_keepPA.maf")
 meta <- read_tsv("metadata/final_metadata_qc_pass.tsv")
-sample_list <- read_lines("metadata/sample_lists/all_one_ppat.list")
+sample_list <- read_tsv("metadata/sample_lists/all_one_ppat.list", show_col_types = FALSE)$sanger_dna_id
 
 ibd_crc_ids <- c("5CPA", "14CPA", "16CPA", "17CPA", "18CPA", "21CPA", "25CPB", "27CPA-1", "3CPA")
 sporadic_crc_ids <- c("4CPB", "8CPA", "9CPA", "22CPA")

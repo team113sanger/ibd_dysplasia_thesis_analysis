@@ -9,7 +9,7 @@ library(trackViewer)
 tp53_muts <- read_tsv("results/p53_mutations/p53_muts.txt")
 mut_status <- read_tsv("results/p53_mutations/p53_status.tsv")
 
-samples <- read_lines("metadata/sample_lists/all_one_ppat.list")
+samples <- read_tsv("metadata/sample_lists/all_one_ppat.list", show_col_types = FALSE)$sanger_dna_id
 
 # Merge tables on sample + protein change --------------------------------
 

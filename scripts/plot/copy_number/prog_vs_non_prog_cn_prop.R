@@ -7,10 +7,10 @@ cn_props <- read_tsv("data/copy_number/proportions/all_cn_props.tsv") |>
   rename(sanger_dna_id = Sample)
 
 # Sample lists
-nprog_pre <- read_lines("metadata/sample_lists/non_progressor_precursor_samples_ppat.tsv")
-prog_pre  <- read_lines("metadata/sample_lists/progressor_precursor_samples_ppat.tsv")
-nprog_fol <- read_lines("metadata/sample_lists/non_progressor_follow_up_samples_ppat.tsv")
-prog_fol  <- read_lines("metadata/sample_lists/progressor_follow_up_samples_ppat.tsv")
+nprog_pre <- read_tsv("metadata/sample_lists/non_progressor_precursor_samples_ppat.tsv", show_col_types = FALSE)$sanger_dna_id
+prog_pre  <- read_tsv("metadata/sample_lists/progressor_precursor_samples_ppat.tsv", show_col_types = FALSE)$sanger_dna_id
+nprog_fol <- read_tsv("metadata/sample_lists/non_progressor_follow_up_samples_ppat.tsv", show_col_types = FALSE)$sanger_dna_id
+prog_fol  <- read_tsv("metadata/sample_lists/progressor_follow_up_samples_ppat.tsv", show_col_types = FALSE)$sanger_dna_id
 
 # Functions
 subset_groups <- function(df, set1, set2, set1_label = "Non-Progressor", set2_label = "Progressor") {

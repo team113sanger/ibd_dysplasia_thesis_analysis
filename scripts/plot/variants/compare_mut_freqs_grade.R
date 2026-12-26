@@ -4,7 +4,7 @@ library(ggplot2)
 library(tidyr)
 
 # Load data
-sample_list <- read_lines("metadata/sample_lists/all_one_ppat.list")
+sample_list <- read_tsv("metadata/sample_lists/all_one_ppat.list", show_col_types = FALSE)$sanger_dna_id
 maf <- read_tsv("data/variants/7100_3235-filtered_mutations_matched_allTum_keepPA.maf")
 meta <- read_tsv("metadata/final_metadata_qc_pass.tsv") |>
   filter(sanger_dna_id %in% sample_list) |>
