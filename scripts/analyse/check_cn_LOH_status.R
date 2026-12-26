@@ -3,6 +3,9 @@
 # Autosomal genes only. Males are hemizygous for chrX, so a minor copy number
 # of 0 there is the constitutive state and not LOH.
 #
+# oncokb_role marks which genes the two-hit reading applies to: LOH at an
+# oncogene is allelic imbalance, not a second hit.
+#
 # Inputs
 #   data/copy_number/cn_LOH_check.tsv  output of
 #     scripts/GISTIC_ASSESS/check_ASCAT_CN_status_qc.pl in the 3235 project:
@@ -11,6 +14,7 @@
 #     the minor copy number is 0.
 #   data/copy_number/genes_to_check.tsv  the gene list and GRCh38 spans given
 #     to that script, from the Ensembl 113 GFF3.
+#   metadata/rescources/cancerGeneList.tsv  OncoKB, for oncokb_role
 #   data/variants/7100_3235-filtered_mutations_matched_allTum_keepPA.maf
 #
 # Output
@@ -28,6 +32,14 @@ meta <- read_tsv("metadata/final_metadata_qc_pass.tsv", show_col_types = FALSE) 
 gene_spans <- read_tsv("data/copy_number/genes_to_check.tsv", show_col_types = FALSE,
                        col_names = c("chr", "gene_start", "gene_end", "gene"))
 stopifnot(!gene_spans$chr %in% c("X", "Y"))
+
+onco_kb <- read_tsv("metadata/rescources/cancerGeneList.tsv", show_col_types = FALSE) |>
+  transmute(gene = `Hugo Symbol`,
+            oncokb_role = case_when(
+              `Is Oncogene` == "Yes" & `Is Tumor Suppressor Gene` == "Yes" ~ "Oncogene/TSG",
+              `Is Oncogene` == "Yes"                                       ~ "Oncogene",
+              `Is Tumor Suppressor Gene` == "Yes"                          ~ "TSG",
+              TRUE                                                         ~ "Neither"))
 
 cn_raw <- read_tsv("data/copy_number/cn_LOH_check.tsv", show_col_types = FALSE) |>
   rename(nMajor = a, nMinor = b) |>
@@ -59,6 +71,7 @@ mutations <- read_tsv("data/variants/7100_3235-filtered_mutations_matched_allTum
 gene_status <- meta |>
   filter(sample %in% samples) |>
   cross_join(select(gene_spans, gene, chr, gene_start, gene_end)) |>
+  left_join(onco_kb, by = "gene") |>
   left_join(mutations, by = c("sample", "gene")) |>
   left_join(select(cn, sample, gene, cn_status, loh, nMajor, nMinor, ploidy,
                    overlap, difficult_frac),
@@ -66,7 +79,7 @@ gene_status <- meta |>
   mutate(n_mutations = coalesce(n_mutations, 0L)) |>
   arrange(sample, gene) |>
   select(sample, study_id, patient_id, group, precursor_or_follow_up,
-         gene, chr, gene_start, gene_end, n_mutations, cn_status, loh,
+         gene, oncokb_role, chr, gene_start, gene_end, n_mutations, cn_status, loh,
          nMajor, nMinor, ploidy, overlap, difficult_frac)
 
 write_tsv(gene_status, "results/tables/cn_LOH_status.tsv")
