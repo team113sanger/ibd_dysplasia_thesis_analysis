@@ -13,8 +13,7 @@ MAF_PATH <- "data/variants/7100_3235-filtered_mutations_matched_allTum_keepPA.ma
 METADATA_PATH <- "metadata/final_metadata_qc_pass.tsv"
 TMB_PATH <- "data/variants/mutations_per_Mb.tsv"
 SAMPLE_LIST_PATH <- "metadata/sample_lists/non_progressor_precursor_samples_ppat.tsv"
-TP53_LOH <- "results/tables/tp53_cn_loh.tsv"
-APC_LOH <- "results/tables/apc_cn_loh.tsv"
+CN_LOH_PATH <- "results/tables/cn_LOH_status.tsv"
 CN_PROP <- "data/copy_number/proportions/all_cn_props.tsv"
 
 
@@ -24,8 +23,7 @@ sample_list <- read_lines(SAMPLE_LIST_PATH)
 metadata <- read_tsv(METADATA_PATH)
 tmb <- read_tsv(TMB_PATH, col_names = FALSE) |>
   filter(X1 %in% sample_list)
-tp53_loh <- read_tsv(TP53_LOH)
-apc_loh <- read_tsv(APC_LOH)
+cn_loh <- read_tsv(CN_LOH_PATH)
 cn_props <- read_tsv(CN_PROP)
 
 
@@ -159,10 +157,12 @@ cnprops_plot_leg <- as_ggplot(get_legend(cnprops_plot + theme(legend.text = elem
 
 ######## Prepare LOH data ########
 ## TP53 ##
-loh_data <- tp53_loh |>
-  rbind(apc_loh) |>
-  select(gene, sample, cn) |>
-  filter(sample %in% sample_list)
+# LOH rows only; add_missing_samples fills the rest with "No LOH".
+loh_data <- cn_loh |>
+  filter(gene %in% c("TP53", "APC"),
+         cn_status %in% c("cn-LOH", "LOH-del", "LOH-amp"),
+         sample %in% sample_list) |>
+  select(gene, sample, cn = cn_status)
 
 loh_complete <- add_missing_samples(sample_list, loh_data, "No LOH")
 loh_expand <- expand_dataframe(loh_complete, "No LOH") |>
