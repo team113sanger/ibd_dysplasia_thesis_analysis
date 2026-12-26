@@ -28,7 +28,7 @@ study_id	sanger_dna_id	phenotype	precursor_or_follow_up	grade_of_dysplasia	diagn
 15CPB	PD62040c	T1	Follow up	Adenocarcinoma	Unknown	UC	8 years	5 months	Rectum	No	No	No	Male	56	None	Progressor	Rectum	PD62040	Yes
 16CPA	PD62041a	T1	Precursor	Low grade	Low grade dysplasia in TA	UC	9 years	1 year 1 month	Sigmoid	No	No	Yes	Male	51	None	Progressor	Left colon	PD62041	Yes
 16CPB	PD62041c	T2	Precursor	Low grade	low grade dysplasia in adenoma	UC	9 years	10 months	Sigmoid	No	No	Yes	Male	51	None	Progressor	Left colon	PD62041	No
-16CPC	PD62041d	T1	Follow up	High grade	Unknown	NA	NA	NA	NA	NA	NA	NA	Male	52	NA	Progressor	Other	PD62041	Yes
+16CPC	PD62041d	T1	Follow up	High grade	Unknown	UC	9 years	At least 10 months	Sigmoid	No	No	Yes	Male	52	None	Progressor	Left colon	PD62041	Yes
 17CPA	PD62042a	T1	Precursor	Low grade	Low grade dysplasia in TA	UC	At least 14 years	2 years 1 month	Rectum	No	No	Yes	Female	73	None	Progressor	Rectum	PD62042	Yes
 17CPB	PD62042c	T2	Follow up	Adenocarcinoma	Adenocaricnoma	UC	At least 14 years	2 years 1 month	Rectum	No	No	Yes	Female	75	None	Progressor	Rectum	PD62042	Yes
 18CPA	PD62043a	T1	Precursor	Low grade	Low grade dysplasia in TVA	UC	14 years	11 months	Rectum	No	No	No	Female	75	None	Progressor	Rectum	PD62043	Yes

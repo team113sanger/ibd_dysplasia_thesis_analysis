@@ -7,8 +7,11 @@ library(dplyr)
 progressors <- read_tsv("metadata/progressors_raw.tsv") |>
   clean_names() |>
   mutate(group = "Progressor") |>
-  select(-macrodissection_coring)
-  #mutate(study_id = str_replace(study_id, "^16CPC-1$", "16CPC")) #Check later is this is correct (16CPC in sanger metadata, 16CPC123 in other)
+  select(-macrodissection_coring) |>
+  # Sanger has one 16CPC (PD62041d); the clinical sheet splits it into 16CPC-1
+  # (HGD, follow up) and 16CPC-2/-3 (LGD). Taken as 16CPC-1: unconfirmed which
+  # area was cored.
+  mutate(study_id = str_replace(study_id, "^16CPC-1$", "16CPC"))
 
 non_progressors <- read_tsv("metadata/non-progressors_raw.tsv") |>
   clean_names() |>
@@ -93,17 +96,17 @@ meta_filtered <- meta_tidy |>
 
 # ------ Manual Fixes ------ 
 # Fix samples with missing metadata (not in prog/non-prog sheets)
-# PD62045c, PD62041d 
+# PD62045c
 meta_edit <- meta_filtered |>
   mutate(
     precursor_or_follow_up = if_else(
-      sanger_dna_id %in% c("PD62045c", "PD62041d"), "Follow up", precursor_or_follow_up
+      sanger_dna_id == "PD62045c", "Follow up", precursor_or_follow_up
     ),
     grade_of_dysplasia = if_else(
-      sanger_dna_id %in% c("PD62045c", "PD62041d"), "High grade", grade_of_dysplasia # Need to follow up if PD62041d really is high grade
+      sanger_dna_id == "PD62045c", "High grade", grade_of_dysplasia
     ),
     group = if_else(
-      sanger_dna_id %in% c("PD62045c", "PD62041d"), "Progressor", group
+      sanger_dna_id == "PD62045c", "Progressor", group
     )
   ) |>
   # Fix incorrect labels in metadata
