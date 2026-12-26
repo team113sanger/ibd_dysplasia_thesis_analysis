@@ -1,18 +1,20 @@
-# Per sample and gene: mutation count and ASCAT copy-number status, for the
-# genes in GENE_CHECK/genes_to_check_19genes.tsv.
+# Per sample and gene: mutation count and ASCAT copy-number status.
+#
+# Autosomal genes only. Males are hemizygous for chrX, so a minor copy number
+# of 0 there is the constitutive state and not LOH.
 #
 # Inputs
-#   data/copy_number/cn_LOH_check_19genes.tsv  output of
+#   data/copy_number/cn_LOH_check.tsv  output of
 #     scripts/GISTIC_ASSESS/check_ASCAT_CN_status_qc.pl in the 3235 project:
 #     one row per sample, gene and overlapping ASCAT segment. cn is the
 #     segment's neutral/loss/gain call, renamed to cn-LOH/LOH-del/LOH-amp where
 #     the minor copy number is 0.
-#   data/copy_number/gene_spans_19genes.tsv  the gene list and GRCh38 spans
-#     given to that script, from the Ensembl 113 GFF3.
+#   data/copy_number/genes_to_check.tsv  the gene list and GRCh38 spans given
+#     to that script, from the Ensembl 113 GFF3.
 #   data/variants/7100_3235-filtered_mutations_matched_allTum_keepPA.maf
 #
 # Output
-#   results/tables/gene_alteration_status.tsv
+#   results/tables/cn_LOH_status.tsv
 
 library(readr)
 library(dplyr)
@@ -21,12 +23,13 @@ samples <- read_tsv("metadata/sample_lists/all_one_ppat.list", show_col_types = 
   pull(sanger_dna_id)
 
 meta <- read_tsv("metadata/final_metadata_qc_pass.tsv", show_col_types = FALSE) |>
-  select(sample = sanger_dna_id, study_id, patient_id, group, precursor_or_follow_up, sex)
+  select(sample = sanger_dna_id, study_id, patient_id, group, precursor_or_follow_up)
 
-gene_spans <- read_tsv("data/copy_number/gene_spans_19genes.tsv", show_col_types = FALSE,
+gene_spans <- read_tsv("data/copy_number/genes_to_check.tsv", show_col_types = FALSE,
                        col_names = c("chr", "gene_start", "gene_end", "gene"))
+stopifnot(!gene_spans$chr %in% c("X", "Y"))
 
-cn_raw <- read_tsv("data/copy_number/cn_LOH_check_19genes.tsv", show_col_types = FALSE) |>
+cn_raw <- read_tsv("data/copy_number/cn_LOH_check.tsv", show_col_types = FALSE) |>
   rename(nMajor = a, nMinor = b) |>
   filter(sample %in% samples)
 
@@ -60,17 +63,13 @@ gene_status <- meta |>
   left_join(select(cn, sample, gene, cn_status, loh, nMajor, nMinor, ploidy,
                    overlap, difficult_frac),
             by = c("sample", "gene")) |>
-  mutate(n_mutations = coalesce(n_mutations, 0L),
-         # Males carry one X, so nMinor == 0 there is the normal state and the
-         # perl's LOH rename is spurious. Only a total loss is a real event.
-         loh = if_else(chr == "X" & sex == "Male" & cn_status != "Homozygous deletion",
-                       NA, loh)) |>
+  mutate(n_mutations = coalesce(n_mutations, 0L)) |>
   arrange(sample, gene) |>
-  select(sample, study_id, patient_id, group, precursor_or_follow_up, sex,
+  select(sample, study_id, patient_id, group, precursor_or_follow_up,
          gene, chr, gene_start, gene_end, n_mutations, cn_status, loh,
          nMajor, nMinor, ploidy, overlap, difficult_frac)
 
-write_tsv(gene_status, "results/tables/gene_alteration_status.tsv")
+write_tsv(gene_status, "results/tables/cn_LOH_status.tsv")
 
 cat("samples:", n_distinct(gene_status$sample),
     " genes:", n_distinct(gene_status$gene),
