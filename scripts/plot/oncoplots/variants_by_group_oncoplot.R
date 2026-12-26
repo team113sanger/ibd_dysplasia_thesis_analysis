@@ -99,7 +99,7 @@ metadata <- metadata |>
 bottom_anno <- HeatmapAnnotation(
   "Grade" = as.vector(metadata$grade_of_dysplasia),
   "IBD" = as.vector(metadata$ibd_diagnosis),
-  "Site" = as.vector(metadata$general_site),
+  "Site" = as.vector(metadata$site_general),
   show_legend = c(
     "Grade" = T,
     "IBD" = T,
