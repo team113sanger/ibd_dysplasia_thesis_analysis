@@ -153,3 +153,11 @@ meta_fin <- meta_edit |>
   mutate(one_per_patient = if_else(sanger_dna_id %in% extra_samples, "No", "Yes"))
 
 write_tsv(meta_fin, "metadata/final_metadata_qc_pass.tsv")
+
+# Copy for ibd_manuscript_figures: the 72 analysed samples, patient IDs without
+# the "x" lesion suffix (only PD62038x c/d remain, so IDs stay unique per lesion)
+meta_fin |>
+  filter(one_per_patient == "Yes") |>
+  mutate(patient_id = sub("x$", "", patient_id)) |>
+  select(-one_per_patient) |>
+  write_tsv("metadata/metadata.tsv")
