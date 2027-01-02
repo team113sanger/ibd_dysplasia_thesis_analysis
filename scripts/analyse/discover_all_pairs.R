@@ -26,6 +26,12 @@
 #
 # Outputs
 #   results/tables/discover_all_pairs.tsv  one row per cohort x test x pair
+#   results/tables/discover_pairs_shown.tsv  the same, restricted to the genes the
+#     exclusivity figure can draw (the figure 1d set: OncoKB genes mutated in >= 5
+#     of the 72 samples, plus the called drivers)
+#   results/tables/discover_figure_pairs.tsv  the three rows the exclusivity
+#     figure annotates. This is the copy the figures repo keeps; the full
+#     results stay here.
 
 .libPaths(c("~/R/x86_64-pc-linux-gnu-library/4.4", .libPaths()))
 suppressMessages({
@@ -106,3 +112,58 @@ cat("Reproduced", nrow(check), "logged min3 pairs\n")
 print(as.data.frame(count(pairs, cohort, test, n_samples, name = "n_pairs")), row.names = FALSE)
 
 write_tsv(pairs, "results/tables/discover_all_pairs.tsv")
+
+# ── The pairs the exclusivity figure can draw ────────────────────────────────
+# Gene set as figure 1d, so the two figures show the same genes.
+
+drivers <- read_tsv("results/tables/driver_genes.tsv", show_col_types = FALSE) |>
+  filter(driver) |> distinct(gene) |> pull(gene)
+oncokb <- read_tsv("metadata/rescources/cancerGeneList.tsv", show_col_types = FALSE) |>
+  pull(`Hugo Symbol`)
+samples_72 <- read_tsv("metadata/metadata.tsv", show_col_types = FALSE)$sanger_dna_id
+
+shown_genes <- read_tsv("data/variants/7100_3235-filtered_mutations_matched_allTum_keepPA.maf",
+                        show_col_types = FALSE,
+                        col_select = c(Tumor_Sample_Barcode, Hugo_Symbol)) |>
+  filter(Tumor_Sample_Barcode %in% samples_72, Hugo_Symbol %in% oncokb) |>
+  distinct(sample = Tumor_Sample_Barcode, gene = Hugo_Symbol) |>
+  count(gene, name = "n_all") |>
+  filter(n_all >= 5 | gene %in% drivers) |>
+  pull(gene)
+
+shown <- filter(pairs, gene1 %in% shown_genes, gene2 %in% shown_genes)
+# Every call must survive the restriction, or the figure would lose a ring
+stopifnot(all(filter(pairs, q_value < 0.2)$gene1 %in% shown_genes),
+          all(filter(pairs, q_value < 0.2)$gene2 %in% shown_genes))
+cat("Genes the figure draws:", length(shown_genes), "| pairs kept:", nrow(shown),
+    "of", nrow(pairs), "\n")
+
+write_tsv(shown, "results/tables/discover_pairs_shown.tsv")
+
+# ── The pairs the exclusivity figure annotates ───────────────────────────────
+# The two calls, which the heatmaps ring and panel b draws, and KRAS/TP53 in the
+# one-per-patient progressors, the q panel c sets against the follow-ups.
+# p and q are DISCOVER's; min_samples is the gene-frequency threshold the run
+# was given and n_samples the cohort's size.
+
+annotated <- tribble(
+  ~cohort,                       ~gene1, ~gene2,
+  "one_per_patient",             "APC",  "RNF43",
+  "progressors_follow_ups",      "KRAS", "TP53",
+  "progressors_one_per_patient", "KRAS", "TP53"
+) |>
+  inner_join(filter(pairs, test == "Mutual exclusivity"),
+             by = c("cohort", "gene1", "gene2")) |>
+  select(cohort, min_samples, n_samples, test, gene1, gene2, p_value, q_value)
+
+# The figure rings exactly the calls, so no call may be missing from these rows
+stopifnot(nrow(annotated) == 3,
+          setequal(paste(filter(pairs, q_value < 0.2)$cohort,
+                         filter(pairs, q_value < 0.2)$gene1,
+                         filter(pairs, q_value < 0.2)$gene2),
+                   paste(filter(annotated, q_value < 0.2)$cohort,
+                         filter(annotated, q_value < 0.2)$gene1,
+                         filter(annotated, q_value < 0.2)$gene2)))
+
+print(as.data.frame(annotated), row.names = FALSE)
+write_tsv(annotated, "results/tables/discover_figure_pairs.tsv")

@@ -1,0 +1,521 @@
+cohort	min_samples	n_samples	test	gene1	gene2	p_value	q_value
+non_progressors_follow_ups	3	17	Co-occurrence	AMER1	APC	0.2984422649143659	0.8494513500108125
+non_progressors_follow_ups	3	17	Co-occurrence	APC	KRAS	0.8670769355409877	0.8861202384197475
+non_progressors_follow_ups	3	17	Co-occurrence	AMER1	KRAS	1	0.9999999999999997
+non_progressors_follow_ups	3	17	Mutual exclusivity	AMER1	APC	0.890996430586761	0.8819381315565976
+non_progressors_follow_ups	3	17	Mutual exclusivity	AMER1	KRAS	0.29536892145973853	0.8819381315565976
+non_progressors_follow_ups	3	17	Mutual exclusivity	APC	KRAS	0.3507516443184413	0.8819381315565976
+non_progressors_one_per_patient	3	23	Co-occurrence	AMER1	APC	0.24515779463456444	0.9670306120427697
+non_progressors_one_per_patient	3	23	Co-occurrence	FAT4	KRAS	0.5812699816879224	0.9670306120427697
+non_progressors_one_per_patient	3	23	Co-occurrence	FAT4	RNF43	0.4093375567022588	0.9670306120427697
+non_progressors_one_per_patient	3	23	Co-occurrence	KRAS	RNF43	0.5812699816879224	0.9670306120427697
+non_progressors_one_per_patient	3	23	Co-occurrence	AMER1	FAT4	1	1
+non_progressors_one_per_patient	3	23	Co-occurrence	AMER1	KRAS	1	1
+non_progressors_one_per_patient	3	23	Co-occurrence	AMER1	RNF43	1	1
+non_progressors_one_per_patient	3	23	Co-occurrence	APC	FAT4	0.8418750330777942	1
+non_progressors_one_per_patient	3	23	Co-occurrence	APC	KRAS	0.8083527442895005	1
+non_progressors_one_per_patient	3	23	Co-occurrence	APC	RNF43	1	1
+non_progressors_one_per_patient	3	23	Mutual exclusivity	AMER1	FAT4	0.5906624432977412	0.9000758551405647
+non_progressors_one_per_patient	3	23	Mutual exclusivity	AMER1	KRAS	0.41873001831207757	0.9000758551405647
+non_progressors_one_per_patient	3	23	Mutual exclusivity	AMER1	RNF43	0.5906624432977412	0.9000758551405647
+non_progressors_one_per_patient	3	23	Mutual exclusivity	APC	FAT4	0.46991763377775947	0.9000758551405647
+non_progressors_one_per_patient	3	23	Mutual exclusivity	APC	KRAS	0.4374164328693321	0.9000758551405647
+non_progressors_one_per_patient	3	23	Mutual exclusivity	APC	RNF43	0.1581249669222058	0.9000758551405647
+non_progressors_one_per_patient	3	23	Mutual exclusivity	FAT4	KRAS	0.7962250090958876	0.9000758551405647
+non_progressors_one_per_patient	3	23	Mutual exclusivity	KRAS	RNF43	0.7962250090958876	0.9000758551405647
+non_progressors_one_per_patient	3	23	Mutual exclusivity	AMER1	APC	0.9152372061451569	0.9225779051533597
+non_progressors_one_per_patient	3	23	Mutual exclusivity	FAT4	RNF43	0.9085556039164389	0.9225779051533597
+non_progressors_precursors	3	21	Co-occurrence	APC	GRIN2A	0.2561682288298206	0.985843494151682
+non_progressors_precursors	3	21	Co-occurrence	FAT4	KRAS	0.37297348762597105	0.985843494151682
+non_progressors_precursors	3	21	Co-occurrence	FAT4	RNF43	0.10985967907487504	0.985843494151682
+non_progressors_precursors	3	21	Co-occurrence	KRAS	RBM10	0.37297348762597105	0.985843494151682
+non_progressors_precursors	3	21	Co-occurrence	KRAS	RNF43	0.37297348762597105	0.985843494151682
+non_progressors_precursors	3	21	Co-occurrence	APC	KRAS	0.8130475512556852	0.9991353515267216
+non_progressors_precursors	3	21	Co-occurrence	APC	RBM10	0.5451352447672014	0.9991353515267216
+non_progressors_precursors	3	21	Co-occurrence	GRIN2A	RBM10	0.44588756168607424	0.9991353515267216
+non_progressors_precursors	3	21	Co-occurrence	APC	FAT4	1	0.9999999999999996
+non_progressors_precursors	3	21	Co-occurrence	APC	RNF43	1	0.9999999999999996
+non_progressors_precursors	3	21	Co-occurrence	FAT4	GRIN2A	1	0.9999999999999996
+non_progressors_precursors	3	21	Co-occurrence	FAT4	RBM10	1	0.9999999999999996
+non_progressors_precursors	3	21	Co-occurrence	GRIN2A	KRAS	1	0.9999999999999996
+non_progressors_precursors	3	21	Co-occurrence	GRIN2A	RNF43	1	0.9999999999999996
+non_progressors_precursors	3	21	Co-occurrence	RBM10	RNF43	1	0.9999999999999996
+non_progressors_precursors	3	21	Mutual exclusivity	APC	FAT4	0.14893149071566958	0.5501026108026319
+non_progressors_precursors	3	21	Mutual exclusivity	APC	RNF43	0.14893149071566958	0.5501026108026319
+non_progressors_precursors	3	21	Mutual exclusivity	APC	KRAS	0.3952409520300528	0.8096335661949842
+non_progressors_precursors	3	21	Mutual exclusivity	GRIN2A	KRAS	0.25725326824859956	0.8096335661949842
+non_progressors_precursors	3	21	Mutual exclusivity	APC	RBM10	0.7438317711701794	0.8794444033887743
+non_progressors_precursors	3	21	Mutual exclusivity	FAT4	GRIN2A	0.5541124383139258	0.8794444033887743
+non_progressors_precursors	3	21	Mutual exclusivity	FAT4	KRAS	0.870239210287439	0.8794444033887743
+non_progressors_precursors	3	21	Mutual exclusivity	FAT4	RBM10	0.5541124383139258	0.8794444033887743
+non_progressors_precursors	3	21	Mutual exclusivity	GRIN2A	RNF43	0.5541124383139258	0.8794444033887743
+non_progressors_precursors	3	21	Mutual exclusivity	KRAS	RBM10	0.870239210287439	0.8794444033887743
+non_progressors_precursors	3	21	Mutual exclusivity	KRAS	RNF43	0.870239210287439	0.8794444033887743
+non_progressors_precursors	3	21	Mutual exclusivity	RBM10	RNF43	0.5541124383139258	0.8794444033887743
+non_progressors_precursors	3	21	Mutual exclusivity	APC	GRIN2A	0.9105331117929445	0.913385537448327
+non_progressors_precursors	3	21	Mutual exclusivity	GRIN2A	RBM10	0.890140320925125	0.913385537448327
+non_progressors_precursors	3	21	Mutual exclusivity	FAT4	RNF43	0.9827227070419834	0.9782759242181185
+one_per_patient	3	43	Co-occurrence	FAT4	PIK3CA	0.06428393088411888	0.9920510091606513
+one_per_patient	3	43	Co-occurrence	AMER1	APC	0.27166021327101153	1
+one_per_patient	3	43	Co-occurrence	AMER1	AXIN2	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	EPHA7	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	FAT4	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	FBXW7	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	GNAS	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	GRIN2A	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	KRAS	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	LRP1B	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	PIK3CA	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	PTPRT	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	RNF43	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	SMAD4	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	SOX9	0.5376542120307315	1
+one_per_patient	3	43	Co-occurrence	AMER1	TCF7L2	1	1
+one_per_patient	3	43	Co-occurrence	AMER1	TP53	1	1
+one_per_patient	3	43	Co-occurrence	APC	AXIN2	1	1
+one_per_patient	3	43	Co-occurrence	APC	EPHA7	1	1
+one_per_patient	3	43	Co-occurrence	APC	FAT4	0.8778858638603564	1
+one_per_patient	3	43	Co-occurrence	APC	FBXW7	0.745444710036916	1
+one_per_patient	3	43	Co-occurrence	APC	GNAS	0.9007034619244073	1
+one_per_patient	3	43	Co-occurrence	APC	GRIN2A	0.27166021327101153	1
+one_per_patient	3	43	Co-occurrence	APC	KRAS	0.6603741912648577	1
+one_per_patient	3	43	Co-occurrence	APC	LRP1B	0.745444710036916	1
+one_per_patient	3	43	Co-occurrence	APC	PIK3CA	0.5899651602548668	1
+one_per_patient	3	43	Co-occurrence	APC	PTPRT	0.5899651602548668	1
+one_per_patient	3	43	Co-occurrence	APC	RNF43	1	1
+one_per_patient	3	43	Co-occurrence	APC	SMAD4	0.8469311283336189	1
+one_per_patient	3	43	Co-occurrence	APC	SOX9	0.27166021327101153	1
+one_per_patient	3	43	Co-occurrence	APC	TCF7L2	0.44362616262708143	1
+one_per_patient	3	43	Co-occurrence	APC	TP53	0.861042325183961	1
+one_per_patient	3	43	Co-occurrence	AXIN2	EPHA7	0.6088143937633905	1
+one_per_patient	3	43	Co-occurrence	AXIN2	FAT4	0.28692706774857624	1
+one_per_patient	3	43	Co-occurrence	AXIN2	FBXW7	1	1
+one_per_patient	3	43	Co-occurrence	AXIN2	GNAS	0.5376542120307315	1
+one_per_patient	3	43	Co-occurrence	AXIN2	GRIN2A	1	1
+one_per_patient	3	43	Co-occurrence	AXIN2	KRAS	0.4760293247231656	1
+one_per_patient	3	43	Co-occurrence	AXIN2	LRP1B	1	1
+one_per_patient	3	43	Co-occurrence	AXIN2	PIK3CA	1	1
+one_per_patient	3	43	Co-occurrence	AXIN2	PTPRT	0.5376542120307315	1
+one_per_patient	3	43	Co-occurrence	AXIN2	RNF43	0.2488717114966268	1
+one_per_patient	3	43	Co-occurrence	AXIN2	SMAD4	1	1
+one_per_patient	3	43	Co-occurrence	AXIN2	SOX9	1	1
+one_per_patient	3	43	Co-occurrence	AXIN2	TCF7L2	1	1
+one_per_patient	3	43	Co-occurrence	AXIN2	TP53	0.8680340899381426	1
+one_per_patient	3	43	Co-occurrence	EPHA7	FAT4	1	1
+one_per_patient	3	43	Co-occurrence	EPHA7	FBXW7	1	1
+one_per_patient	3	43	Co-occurrence	EPHA7	GNAS	1	1
+one_per_patient	3	43	Co-occurrence	EPHA7	GRIN2A	1	1
+one_per_patient	3	43	Co-occurrence	EPHA7	KRAS	1	1
+one_per_patient	3	43	Co-occurrence	EPHA7	LRP1B	1	1
+one_per_patient	3	43	Co-occurrence	EPHA7	PIK3CA	1	1
+one_per_patient	3	43	Co-occurrence	EPHA7	PTPRT	1	1
+one_per_patient	3	43	Co-occurrence	EPHA7	RNF43	0.8121875555070361	1
+one_per_patient	3	43	Co-occurrence	EPHA7	SMAD4	1	1
+one_per_patient	3	43	Co-occurrence	EPHA7	SOX9	1	1
+one_per_patient	3	43	Co-occurrence	EPHA7	TCF7L2	1	1
+one_per_patient	3	43	Co-occurrence	EPHA7	TP53	0.33310782695698904	1
+one_per_patient	3	43	Co-occurrence	FAT4	FBXW7	0.8374477571517825	1
+one_per_patient	3	43	Co-occurrence	FAT4	GNAS	0.7597395873298732	1
+one_per_patient	3	43	Co-occurrence	FAT4	GRIN2A	0.7597395873298732	1
+one_per_patient	3	43	Co-occurrence	FAT4	KRAS	0.741158091220659	1
+one_per_patient	3	43	Co-occurrence	FAT4	LRP1B	0.4056199661154366	1
+one_per_patient	3	43	Co-occurrence	FAT4	PTPRT	0.7597395873298732	1
+one_per_patient	3	43	Co-occurrence	FAT4	RNF43	0.12623347186011835	1
+one_per_patient	3	43	Co-occurrence	FAT4	SMAD4	0.5096323248138108	1
+one_per_patient	3	43	Co-occurrence	FAT4	SOX9	1	1
+one_per_patient	3	43	Co-occurrence	FAT4	TCF7L2	1	1
+one_per_patient	3	43	Co-occurrence	FAT4	TP53	0.5424485079982722	1
+one_per_patient	3	43	Co-occurrence	FBXW7	GNAS	1	1
+one_per_patient	3	43	Co-occurrence	FBXW7	GRIN2A	1	1
+one_per_patient	3	43	Co-occurrence	FBXW7	KRAS	0.3034761507859288	1
+one_per_patient	3	43	Co-occurrence	FBXW7	LRP1B	0.6854660502621286	1
+one_per_patient	3	43	Co-occurrence	FBXW7	PIK3CA	0.6088143937633905	1
+one_per_patient	3	43	Co-occurrence	FBXW7	PTPRT	1	1
+one_per_patient	3	43	Co-occurrence	FBXW7	RNF43	0.8121875555070361	1
+one_per_patient	3	43	Co-occurrence	FBXW7	SMAD4	0.7399055029327444	1
+one_per_patient	3	43	Co-occurrence	FBXW7	SOX9	1	1
+one_per_patient	3	43	Co-occurrence	FBXW7	TCF7L2	1	1
+one_per_patient	3	43	Co-occurrence	FBXW7	TP53	0.33310782695698904	1
+one_per_patient	3	43	Co-occurrence	GNAS	GRIN2A	1	1
+one_per_patient	3	43	Co-occurrence	GNAS	KRAS	0.1740924675021589	1
+one_per_patient	3	43	Co-occurrence	GNAS	LRP1B	1	1
+one_per_patient	3	43	Co-occurrence	GNAS	PIK3CA	1	1
+one_per_patient	3	43	Co-occurrence	GNAS	PTPRT	0.5376542120307315	1
+one_per_patient	3	43	Co-occurrence	GNAS	RNF43	0.7331621368188954	1
+one_per_patient	3	43	Co-occurrence	GNAS	SMAD4	1	1
+one_per_patient	3	43	Co-occurrence	GNAS	SOX9	0.5376542120307315	1
+one_per_patient	3	43	Co-occurrence	GNAS	TCF7L2	0.6088143937633905	1
+one_per_patient	3	43	Co-occurrence	GNAS	TP53	1	1
+one_per_patient	3	43	Co-occurrence	GRIN2A	KRAS	1	1
+one_per_patient	3	43	Co-occurrence	GRIN2A	LRP1B	1	1
+one_per_patient	3	43	Co-occurrence	GRIN2A	PIK3CA	1	1
+one_per_patient	3	43	Co-occurrence	GRIN2A	PTPRT	0.5376542120307315	1
+one_per_patient	3	43	Co-occurrence	GRIN2A	RNF43	1	1
+one_per_patient	3	43	Co-occurrence	GRIN2A	SMAD4	0.6608552462157676	1
+one_per_patient	3	43	Co-occurrence	GRIN2A	SOX9	1	1
+one_per_patient	3	43	Co-occurrence	GRIN2A	TCF7L2	1	1
+one_per_patient	3	43	Co-occurrence	GRIN2A	TP53	0.5016031977935305	1
+one_per_patient	3	43	Co-occurrence	KRAS	LRP1B	0.6294277094192329	1
+one_per_patient	3	43	Co-occurrence	KRAS	PIK3CA	0.8575970677304344	1
+one_per_patient	3	43	Co-occurrence	KRAS	PTPRT	0.4760293247231656	1
+one_per_patient	3	43	Co-occurrence	KRAS	RNF43	0.8814474554023806	1
+one_per_patient	3	43	Co-occurrence	KRAS	SMAD4	0.7435107344270391	1
+one_per_patient	3	43	Co-occurrence	KRAS	SOX9	0.4760293247231656	1
+one_per_patient	3	43	Co-occurrence	KRAS	TCF7L2	0.6294277094192329	1
+one_per_patient	3	43	Co-occurrence	KRAS	TP53	0.973026105932757	1
+one_per_patient	3	43	Co-occurrence	LRP1B	PIK3CA	0.12506886834644015	1
+one_per_patient	3	43	Co-occurrence	LRP1B	PTPRT	0.6088143937633905	1
+one_per_patient	3	43	Co-occurrence	LRP1B	RNF43	0.8121875555070361	1
+one_per_patient	3	43	Co-occurrence	LRP1B	SMAD4	0.24612829351941912	1
+one_per_patient	3	43	Co-occurrence	LRP1B	SOX9	1	1
+one_per_patient	3	43	Co-occurrence	LRP1B	TCF7L2	1	1
+one_per_patient	3	43	Co-occurrence	LRP1B	TP53	0.6567754807433333	1
+one_per_patient	3	43	Co-occurrence	PIK3CA	PTPRT	1	1
+one_per_patient	3	43	Co-occurrence	PIK3CA	RNF43	0.7331621368188954	1
+one_per_patient	3	43	Co-occurrence	PIK3CA	SMAD4	0.16752412392290195	1
+one_per_patient	3	43	Co-occurrence	PIK3CA	SOX9	1	1
+one_per_patient	3	43	Co-occurrence	PIK3CA	TCF7L2	1	1
+one_per_patient	3	43	Co-occurrence	PIK3CA	TP53	0.5016031977935305	1
+one_per_patient	3	43	Co-occurrence	PTPRT	RNF43	0.7331621368188954	1
+one_per_patient	3	43	Co-occurrence	PTPRT	SMAD4	0.6608552462157676	1
+one_per_patient	3	43	Co-occurrence	PTPRT	SOX9	1	1
+one_per_patient	3	43	Co-occurrence	PTPRT	TCF7L2	1	1
+one_per_patient	3	43	Co-occurrence	PTPRT	TP53	0.8680340899381426	1
+one_per_patient	3	43	Co-occurrence	RNF43	SMAD4	0.8635448939946412	1
+one_per_patient	3	43	Co-occurrence	RNF43	SOX9	1	1
+one_per_patient	3	43	Co-occurrence	RNF43	TCF7L2	1	1
+one_per_patient	3	43	Co-occurrence	RNF43	TP53	0.4382967258605318	1
+one_per_patient	3	43	Co-occurrence	SMAD4	SOX9	1	1
+one_per_patient	3	43	Co-occurrence	SMAD4	TCF7L2	1	1
+one_per_patient	3	43	Co-occurrence	SMAD4	TP53	0.471147880058169	1
+one_per_patient	3	43	Co-occurrence	SOX9	TCF7L2	0.12506886834644015	1
+one_per_patient	3	43	Co-occurrence	SOX9	TP53	0.8680340899381426	1
+one_per_patient	3	43	Co-occurrence	TCF7L2	TP53	0.9297388336462996	1
+one_per_patient	3	43	Mutual exclusivity	APC	RNF43	0.0054128779257113825	0.03903240465912622
+one_per_patient	3	43	Mutual exclusivity	APC	EPHA7	0.046946640572076814	0.3565335231114508
+one_per_patient	3	43	Mutual exclusivity	AMER1	TP53	0.13196591006185746	0.5516152710753015
+one_per_patient	3	43	Mutual exclusivity	APC	AXIN2	0.0992965380755927	0.5516152710753015
+one_per_patient	3	43	Mutual exclusivity	EPHA7	KRAS	0.0782334359818663	0.5516152710753015
+one_per_patient	3	43	Mutual exclusivity	GNAS	TP53	0.13196591006185746	0.5516152710753015
+one_per_patient	3	43	Mutual exclusivity	KRAS	TP53	0.09191346332462838	0.5516152710753015
+one_per_patient	3	43	Mutual exclusivity	AMER1	KRAS	0.14240293226956557	0.7255393041779009
+one_per_patient	3	43	Mutual exclusivity	GRIN2A	KRAS	0.14240293226956557	0.7255393041779009
+one_per_patient	3	43	Mutual exclusivity	EPHA7	FAT4	0.16255224284821748	0.7370341053596475
+one_per_patient	3	43	Mutual exclusivity	FAT4	TCF7L2	0.16255224284821748	0.7370341053596475
+one_per_patient	3	43	Mutual exclusivity	AMER1	FAT4	0.2402604126701268	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	AMER1	RNF43	0.26683786318110464	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	APC	FAT4	0.2963836721944987	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	APC	TP53	0.26786864534116306	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	EPHA7	FBXW7	0.31453394973787147	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	EPHA7	LRP1B	0.31453394973787147	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	EPHA7	SMAD4	0.26009449706725557	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	EPHA7	TCF7L2	0.31453394973787147	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	FAT4	SOX9	0.2402604126701268	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	FBXW7	TCF7L2	0.31453394973787147	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	GRIN2A	RNF43	0.26683786318110464	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	LRP1B	TCF7L2	0.31453394973787147	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	RNF43	SOX9	0.26683786318110464	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	RNF43	TCF7L2	0.18781244449296391	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	SMAD4	TCF7L2	0.26009449706725557	0.7468920458030999
+one_per_patient	3	43	Mutual exclusivity	AMER1	EPHA7	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	AMER1	FBXW7	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	AMER1	LRP1B	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	AMER1	SMAD4	0.33914475378423237	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	AMER1	TCF7L2	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	APC	SMAD4	0.4021353721893339	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	AXIN2	FBXW7	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	AXIN2	LRP1B	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	AXIN2	SMAD4	0.33914475378423237	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	AXIN2	TCF7L2	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	EPHA7	GNAS	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	EPHA7	GRIN2A	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	EPHA7	PIK3CA	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	EPHA7	PTPRT	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	EPHA7	SOX9	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	FBXW7	GNAS	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	FBXW7	GRIN2A	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	FBXW7	PTPRT	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	FBXW7	SOX9	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	GNAS	LRP1B	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	GNAS	SMAD4	0.33914475378423237	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	GRIN2A	LRP1B	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	GRIN2A	TCF7L2	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	KRAS	RNF43	0.3425370443667392	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	LRP1B	SOX9	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	PIK3CA	TCF7L2	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	PTPRT	TCF7L2	0.3911856062366094	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	SMAD4	SOX9	0.33914475378423237	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	TCF7L2	TP53	0.3432245192566668	0.7568148503113675
+one_per_patient	3	43	Mutual exclusivity	APC	GNAS	0.4100348397451333	0.7576361769462505
+one_per_patient	3	43	Mutual exclusivity	AMER1	AXIN2	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	AMER1	GNAS	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	AMER1	GRIN2A	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	AMER1	PIK3CA	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	AMER1	PTPRT	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	AXIN2	GRIN2A	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	AXIN2	PIK3CA	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	AXIN2	SOX9	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	GNAS	GRIN2A	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	GNAS	PIK3CA	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	GRIN2A	PIK3CA	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	GRIN2A	SOX9	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	PIK3CA	PTPRT	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	PIK3CA	SOX9	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	PTPRT	SOX9	0.46234578796926856	0.8128663411236303
+one_per_patient	3	43	Mutual exclusivity	APC	KRAS	0.5149242483248946	0.8139654730202817
+one_per_patient	3	43	Mutual exclusivity	AXIN2	TP53	0.49839680220646954	0.8139654730202817
+one_per_patient	3	43	Mutual exclusivity	FAT4	KRAS	0.5058907302763206	0.8139654730202817
+one_per_patient	3	43	Mutual exclusivity	PTPRT	TP53	0.49839680220646954	0.8139654730202817
+one_per_patient	3	43	Mutual exclusivity	SOX9	TP53	0.49839680220646954	0.8139654730202817
+one_per_patient	3	43	Mutual exclusivity	KRAS	PIK3CA	0.5239706752768344	0.8181602880438757
+one_per_patient	3	43	Mutual exclusivity	RNF43	SMAD4	0.5469988002391456	0.8195044466651196
+one_per_patient	3	43	Mutual exclusivity	APC	FBXW7	0.5563738373729186	0.8201142511662347
+one_per_patient	3	43	Mutual exclusivity	APC	LRP1B	0.5563738373729186	0.8201142511662347
+one_per_patient	3	43	Mutual exclusivity	KRAS	SMAD4	0.5650946031299138	0.8201142511662347
+one_per_patient	3	43	Mutual exclusivity	FAT4	FBXW7	0.5943800338845634	0.8201213455107306
+one_per_patient	3	43	Mutual exclusivity	EPHA7	RNF43	0.643752000923758	0.8218044964472118
+one_per_patient	3	43	Mutual exclusivity	FBXW7	RNF43	0.643752000923758	0.8218044964472118
+one_per_patient	3	43	Mutual exclusivity	LRP1B	RNF43	0.643752000923758	0.8218044964472118
+one_per_patient	3	43	Mutual exclusivity	FAT4	TP53	0.6874182822620145	0.8221078219442837
+one_per_patient	3	43	Mutual exclusivity	LRP1B	TP53	0.666892173043011	0.8221078219442837
+one_per_patient	3	43	Mutual exclusivity	KRAS	LRP1B	0.6965238492140712	0.8223677833117788
+one_per_patient	3	43	Mutual exclusivity	KRAS	TCF7L2	0.6965238492140712	0.8223677833117788
+one_per_patient	3	43	Mutual exclusivity	FAT4	GNAS	0.7130729322514238	0.8256208288244018
+one_per_patient	3	43	Mutual exclusivity	FAT4	GRIN2A	0.7130729322514238	0.8256208288244018
+one_per_patient	3	43	Mutual exclusivity	FAT4	PTPRT	0.7130729322514238	0.8256208288244018
+one_per_patient	3	43	Mutual exclusivity	APC	PIK3CA	0.7283397867289885	0.8263527746335688
+one_per_patient	3	43	Mutual exclusivity	APC	PTPRT	0.7283397867289885	0.8263527746335688
+one_per_patient	3	43	Mutual exclusivity	GNAS	RNF43	0.7511282885033732	0.8278191825603165
+one_per_patient	3	43	Mutual exclusivity	PIK3CA	RNF43	0.7511282885033732	0.8278191825603165
+one_per_patient	3	43	Mutual exclusivity	PTPRT	RNF43	0.7511282885033732	0.8278191825603165
+one_per_patient	3	43	Mutual exclusivity	FBXW7	SMAD4	0.7538717064805809	0.8321329696118352
+one_per_patient	3	43	Mutual exclusivity	RNF43	TP53	0.776888085343072	0.8321329696118352
+one_per_patient	3	43	Mutual exclusivity	SMAD4	TP53	0.7803589596181787	0.8321329696118352
+one_per_patient	3	43	Mutual exclusivity	APC	TCF7L2	0.7993751575488722	0.8426420216428611
+one_per_patient	3	43	Mutual exclusivity	FAT4	SMAD4	0.8084270986271778	0.8441267960924634
+one_per_patient	3	43	Mutual exclusivity	GRIN2A	TP53	0.8062666841369065	0.8441267960924634
+one_per_patient	3	43	Mutual exclusivity	PIK3CA	TP53	0.8062666841369065	0.8441267960924634
+one_per_patient	3	43	Mutual exclusivity	AXIN2	KRAS	0.8259075324978411	0.8554119493751721
+one_per_patient	3	43	Mutual exclusivity	FBXW7	LRP1B	0.8137666693140007	0.8554119493751721
+one_per_patient	3	43	Mutual exclusivity	KRAS	PTPRT	0.8259075324978411	0.8554119493751721
+one_per_patient	3	43	Mutual exclusivity	KRAS	SOX9	0.8259075324978411	0.8554119493751721
+one_per_patient	3	43	Mutual exclusivity	GRIN2A	SMAD4	0.832475876077098	0.8564821511228548
+one_per_patient	3	43	Mutual exclusivity	PTPRT	SMAD4	0.832475876077098	0.8564821511228548
+one_per_patient	3	43	Mutual exclusivity	AXIN2	EPHA7	0.8749311316535598	0.9091031789195883
+one_per_patient	3	43	Mutual exclusivity	EPHA7	TP53	0.8757685294522799	0.9091031789195883
+one_per_patient	3	43	Mutual exclusivity	FAT4	LRP1B	0.8774841022426467	0.9091031789195883
+one_per_patient	3	43	Mutual exclusivity	FBXW7	KRAS	0.8933529604494962	0.9091031789195883
+one_per_patient	3	43	Mutual exclusivity	FBXW7	PIK3CA	0.8749311316535598	0.9091031789195883
+one_per_patient	3	43	Mutual exclusivity	FBXW7	TP53	0.8757685294522799	0.9091031789195883
+one_per_patient	3	43	Mutual exclusivity	GNAS	TCF7L2	0.8749311316535598	0.9091031789195883
+one_per_patient	3	43	Mutual exclusivity	LRP1B	PTPRT	0.8749311316535598	0.9091031789195883
+one_per_patient	3	43	Mutual exclusivity	AMER1	APC	0.9087195937880957	0.9105791417027999
+one_per_patient	3	43	Mutual exclusivity	APC	GRIN2A	0.9087195937880957	0.9105791417027999
+one_per_patient	3	43	Mutual exclusivity	APC	SOX9	0.9087195937880957	0.9105791417027999
+one_per_patient	3	43	Mutual exclusivity	AMER1	SOX9	0.917132450744261	0.934550534882387
+one_per_patient	3	43	Mutual exclusivity	AXIN2	GNAS	0.917132450744261	0.934550534882387
+one_per_patient	3	43	Mutual exclusivity	AXIN2	PTPRT	0.917132450744261	0.934550534882387
+one_per_patient	3	43	Mutual exclusivity	GNAS	PTPRT	0.917132450744261	0.934550534882387
+one_per_patient	3	43	Mutual exclusivity	GNAS	SOX9	0.917132450744261	0.934550534882387
+one_per_patient	3	43	Mutual exclusivity	GRIN2A	PTPRT	0.917132450744261	0.934550534882387
+one_per_patient	3	43	Mutual exclusivity	AXIN2	FAT4	0.9357160691158811	0.9383357847984444
+one_per_patient	3	43	Mutual exclusivity	AXIN2	RNF43	0.9509441663225994	0.9395096832944286
+one_per_patient	3	43	Mutual exclusivity	LRP1B	SMAD4	0.9529343890269366	0.940670832475094
+one_per_patient	3	43	Mutual exclusivity	FAT4	RNF43	0.9645449917148164	0.940801311084811
+one_per_patient	3	43	Mutual exclusivity	GNAS	KRAS	0.9550257759576944	0.940801311084811
+one_per_patient	3	43	Mutual exclusivity	PIK3CA	SMAD4	0.976468686137468	0.9503354419831676
+one_per_patient	3	43	Mutual exclusivity	LRP1B	PIK3CA	0.98612189041719	0.9697263408022649
+one_per_patient	3	43	Mutual exclusivity	SOX9	TCF7L2	0.98612189041719	0.9697263408022649
+one_per_patient	3	43	Mutual exclusivity	FAT4	PIK3CA	0.9902854687013242	0.9719549626280353
+progressors_follow_ups	3	18	Co-occurrence	APC	KRAS	0.43513334423670424	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	APC	PIK3CA	0.5398281963584417	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	EPHA7	TP53	0.3802876950895049	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	FAT4	LRP1B	0.4022749783351429	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	FAT4	PIK3CA	0.10517289028912369	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	FAT4	RNF43	0.19603397703556924	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	FAT4	SMAD4	0.6544583184038288	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	FAT4	TP53	0.7558967607093818	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	LRP1B	PIK3CA	0.22327342066520584	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	LRP1B	SMAD4	0.4022749783351429	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	LRP1B	TP53	0.7193356284338411	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	PIK3CA	SMAD4	0.4022749783351429	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	PIK3CA	TP53	0.7193356284338411	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	RNF43	TP53	0.5934776095295264	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	SMAD4	TP53	0.7558967607093818	0.8309091471064672
+progressors_follow_ups	3	18	Co-occurrence	APC	FAT4	0.803151943718363	0.9560301561223249
+progressors_follow_ups	3	18	Co-occurrence	APC	SMAD4	0.803151943718363	0.9560301561223249
+progressors_follow_ups	3	18	Co-occurrence	APC	TP53	0.782391738203797	0.9560301561223249
+progressors_follow_ups	3	18	Co-occurrence	EPHA7	RNF43	0.8402572179138224	0.9560301561223249
+progressors_follow_ups	3	18	Co-occurrence	FAT4	KRAS	0.803151943718363	0.9560301561223249
+progressors_follow_ups	3	18	Co-occurrence	KRAS	SMAD4	0.803151943718363	0.9560301561223249
+progressors_follow_ups	3	18	Co-occurrence	LRP1B	RNF43	0.8402572179138224	0.9560301561223249
+progressors_follow_ups	3	18	Co-occurrence	PIK3CA	RNF43	0.8402572179138224	0.9560301561223249
+progressors_follow_ups	3	18	Co-occurrence	APC	EPHA7	1	0.9999999999999999
+progressors_follow_ups	3	18	Co-occurrence	APC	LRP1B	0.9202636704777476	0.9999999999999999
+progressors_follow_ups	3	18	Co-occurrence	APC	RNF43	1	0.9999999999999999
+progressors_follow_ups	3	18	Co-occurrence	EPHA7	FAT4	1	0.9999999999999999
+progressors_follow_ups	3	18	Co-occurrence	EPHA7	KRAS	1	0.9999999999999999
+progressors_follow_ups	3	18	Co-occurrence	EPHA7	LRP1B	1	0.9999999999999999
+progressors_follow_ups	3	18	Co-occurrence	EPHA7	PIK3CA	1	0.9999999999999999
+progressors_follow_ups	3	18	Co-occurrence	EPHA7	SMAD4	1	0.9999999999999999
+progressors_follow_ups	3	18	Co-occurrence	KRAS	LRP1B	0.9202636704777476	0.9999999999999999
+progressors_follow_ups	3	18	Co-occurrence	KRAS	PIK3CA	0.9202636704777476	0.9999999999999999
+progressors_follow_ups	3	18	Co-occurrence	KRAS	RNF43	0.9611279213968267	0.9999999999999999
+progressors_follow_ups	3	18	Co-occurrence	KRAS	TP53	0.9994046518357875	0.9999999999999999
+progressors_follow_ups	3	18	Co-occurrence	RNF43	SMAD4	0.9271391515523977	0.9999999999999999
+progressors_follow_ups	3	18	Mutual exclusivity	KRAS	TP53	0.012696622466601743	0.09138707808102614
+progressors_follow_ups	3	18	Mutual exclusivity	APC	RNF43	0.038872078603173356	0.2985775169626103
+progressors_follow_ups	3	18	Mutual exclusivity	APC	EPHA7	0.07973632952225235	0.4738447689235
+progressors_follow_ups	3	18	Mutual exclusivity	EPHA7	KRAS	0.07973632952225235	0.4738447689235
+progressors_follow_ups	3	18	Mutual exclusivity	EPHA7	FAT4	0.12316361835042067	0.622625467012289
+progressors_follow_ups	3	18	Mutual exclusivity	EPHA7	LRP1B	0.21771611506048175	0.622625467012289
+progressors_follow_ups	3	18	Mutual exclusivity	EPHA7	PIK3CA	0.21771611506048175	0.622625467012289
+progressors_follow_ups	3	18	Mutual exclusivity	EPHA7	SMAD4	0.12316361835042067	0.622625467012289
+progressors_follow_ups	3	18	Mutual exclusivity	KRAS	RNF43	0.3039141360707947	0.6475992278934817
+progressors_follow_ups	3	18	Mutual exclusivity	APC	TP53	0.4398455866231665	0.6655141033279355
+progressors_follow_ups	3	18	Mutual exclusivity	RNF43	SMAD4	0.4563706728693946	0.6679590256414747
+progressors_follow_ups	3	18	Mutual exclusivity	APC	FAT4	0.5127793144816993	0.6701039253206499
+progressors_follow_ups	3	18	Mutual exclusivity	APC	LRP1B	0.46017180364155835	0.6701039253206499
+progressors_follow_ups	3	18	Mutual exclusivity	APC	SMAD4	0.5127793144816993	0.6701039253206499
+progressors_follow_ups	3	18	Mutual exclusivity	FAT4	KRAS	0.5127793144816993	0.6701039253206499
+progressors_follow_ups	3	18	Mutual exclusivity	FAT4	TP53	0.5088006909718457	0.6701039253206499
+progressors_follow_ups	3	18	Mutual exclusivity	KRAS	LRP1B	0.46017180364155835	0.6701039253206499
+progressors_follow_ups	3	18	Mutual exclusivity	KRAS	PIK3CA	0.46017180364155835	0.6701039253206499
+progressors_follow_ups	3	18	Mutual exclusivity	KRAS	SMAD4	0.5127793144816993	0.6701039253206499
+progressors_follow_ups	3	18	Mutual exclusivity	SMAD4	TP53	0.5088006909718457	0.6701039253206499
+progressors_follow_ups	3	18	Mutual exclusivity	LRP1B	TP53	0.6197123049104951	0.7283082042175579
+progressors_follow_ups	3	18	Mutual exclusivity	PIK3CA	TP53	0.6197123049104951	0.7283082042175579
+progressors_follow_ups	3	18	Mutual exclusivity	EPHA7	RNF43	0.6820835360642968	0.7700241573607077
+progressors_follow_ups	3	18	Mutual exclusivity	LRP1B	RNF43	0.6820835360642968	0.7700241573607077
+progressors_follow_ups	3	18	Mutual exclusivity	PIK3CA	RNF43	0.6820835360642968	0.7700241573607077
+progressors_follow_ups	3	18	Mutual exclusivity	RNF43	TP53	0.6919660896550422	0.7700241573607077
+progressors_follow_ups	3	18	Mutual exclusivity	FAT4	SMAD4	0.7041591369706115	0.7706762430936771
+progressors_follow_ups	3	18	Mutual exclusivity	APC	KRAS	0.7971944417923503	0.8553736113391722
+progressors_follow_ups	3	18	Mutual exclusivity	APC	PIK3CA	0.8035132806471509	0.8659778532499802
+progressors_follow_ups	3	18	Mutual exclusivity	EPHA7	TP53	0.8581874166096228	0.8771798329864191
+progressors_follow_ups	3	18	Mutual exclusivity	FAT4	LRP1B	0.8948271097108763	0.8846659559252235
+progressors_follow_ups	3	18	Mutual exclusivity	LRP1B	SMAD4	0.8948271097108763	0.8846659559252235
+progressors_follow_ups	3	18	Mutual exclusivity	PIK3CA	SMAD4	0.8948271097108763	0.8846659559252235
+progressors_follow_ups	3	18	Mutual exclusivity	FAT4	RNF43	0.9536964396514325	0.9140632417125157
+progressors_follow_ups	3	18	Mutual exclusivity	LRP1B	PIK3CA	0.967176911446888	0.9551137316551775
+progressors_follow_ups	3	18	Mutual exclusivity	FAT4	PIK3CA	0.9825377128430176	0.9646820894077107
+progressors_one_per_patient	3	20	Co-occurrence	APC	FBXW7	0.7021334581060903	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	APC	KRAS	0.4172754114490067	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	APC	PIK3CA	0.5454449644487908	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	APC	TP53	0.7447583693070625	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	EPHA7	TP53	0.407265780914542	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	FAT4	LRP1B	0.35905685633077666	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	FAT4	PIK3CA	0.08622839337940935	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	FAT4	RNF43	0.16283485739070058	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	FAT4	SMAD4	0.6016340598867924	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	FBXW7	KRAS	0.4191360112730179	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	FBXW7	TP53	0.6226760492027454	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	LRP1B	PIK3CA	0.195020311315803	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	LRP1B	SMAD4	0.35905685633077666	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	LRP1B	TP53	0.7342724442257789	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	PIK3CA	SMAD4	0.35905685633077666	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	PIK3CA	TP53	0.7342724442257789	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	RNF43	TP53	0.6226760492027454	0.8121950095855125
+progressors_one_per_patient	3	20	Co-occurrence	APC	EPHA7	1	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	APC	FAT4	0.8090770526531231	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	APC	LRP1B	0.9149745314328248	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	APC	RNF43	1	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	APC	SMAD4	0.8090770526531231	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	EPHA7	FAT4	1	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	EPHA7	FBXW7	1	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	EPHA7	KRAS	1	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	EPHA7	LRP1B	1	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	EPHA7	PIK3CA	1	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	EPHA7	RNF43	0.8084356294177598	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	EPHA7	SMAD4	1	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	FAT4	FBXW7	0.9058446855909685	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	FAT4	KRAS	0.8503141313741828	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	FAT4	TP53	0.7811273514447851	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	FBXW7	LRP1B	0.8084356294177598	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	FBXW7	PIK3CA	0.8084356294177598	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	FBXW7	RNF43	0.8690104378001875	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	FBXW7	SMAD4	0.9058446855909685	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	KRAS	LRP1B	0.9278407883770065	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	KRAS	PIK3CA	0.9278407883770065	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	KRAS	RNF43	0.9675370316274237	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	KRAS	SMAD4	0.8503141313741828	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	KRAS	TP53	0.9872163015887992	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	LRP1B	RNF43	0.8084356294177598	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	PIK3CA	RNF43	0.8084356294177598	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	RNF43	SMAD4	0.9058446855909685	0.9999999999999997
+progressors_one_per_patient	3	20	Co-occurrence	SMAD4	TP53	0.7811273514447851	0.9999999999999997
+progressors_one_per_patient	3	20	Mutual exclusivity	APC	RNF43	0.04129744066897959	0.430708188090181
+progressors_one_per_patient	3	20	Mutual exclusivity	KRAS	TP53	0.055285801783878465	0.49138189585944014
+progressors_one_per_patient	3	20	Mutual exclusivity	APC	EPHA7	0.08502546856717519	0.5472067373850505
+progressors_one_per_patient	3	20	Mutual exclusivity	EPHA7	KRAS	0.07215921162299352	0.5472067373850505
+progressors_one_per_patient	3	20	Mutual exclusivity	EPHA7	FAT4	0.1509991549235939	0.672131482212128
+progressors_one_per_patient	3	20	Mutual exclusivity	EPHA7	FBXW7	0.19156437058224018	0.672131482212128
+progressors_one_per_patient	3	20	Mutual exclusivity	EPHA7	LRP1B	0.2540092970058077	0.672131482212128
+progressors_one_per_patient	3	20	Mutual exclusivity	EPHA7	PIK3CA	0.2540092970058077	0.672131482212128
+progressors_one_per_patient	3	20	Mutual exclusivity	EPHA7	SMAD4	0.1509991549235939	0.672131482212128
+progressors_one_per_patient	3	20	Mutual exclusivity	KRAS	RNF43	0.2501957835204804	0.672131482212128
+progressors_one_per_patient	3	20	Mutual exclusivity	KRAS	LRP1B	0.40655488562724323	0.696005529433824
+progressors_one_per_patient	3	20	Mutual exclusivity	KRAS	PIK3CA	0.40655488562724323	0.696005529433824
+progressors_one_per_patient	3	20	Mutual exclusivity	APC	FAT4	0.49647493879458593	0.6962865725924033
+progressors_one_per_patient	3	20	Mutual exclusivity	APC	LRP1B	0.45455503555120924	0.6962865725924033
+progressors_one_per_patient	3	20	Mutual exclusivity	APC	SMAD4	0.49647493879458593	0.6962865725924033
+progressors_one_per_patient	3	20	Mutual exclusivity	APC	TP53	0.46358450340241997	0.6962865725924033
+progressors_one_per_patient	3	20	Mutual exclusivity	FAT4	KRAS	0.4249070675995154	0.6962865725924033
+progressors_one_per_patient	3	20	Mutual exclusivity	FAT4	TP53	0.46788160959571296	0.6962865725924033
+progressors_one_per_patient	3	20	Mutual exclusivity	KRAS	SMAD4	0.4249070675995154	0.6962865725924033
+progressors_one_per_patient	3	20	Mutual exclusivity	SMAD4	TP53	0.46788160959571296	0.6962865725924033
+progressors_one_per_patient	3	20	Mutual exclusivity	FAT4	FBXW7	0.5073279669727108	0.6969139294776073
+progressors_one_per_patient	3	20	Mutual exclusivity	FBXW7	SMAD4	0.5073279669727108	0.6969139294776073
+progressors_one_per_patient	3	20	Mutual exclusivity	RNF43	SMAD4	0.5073279669727108	0.6969139294776073
+progressors_one_per_patient	3	20	Mutual exclusivity	LRP1B	TP53	0.592734219085458	0.7094706711346491
+progressors_one_per_patient	3	20	Mutual exclusivity	PIK3CA	TP53	0.592734219085458	0.7094706711346491
+progressors_one_per_patient	3	20	Mutual exclusivity	FBXW7	RNF43	0.605543032448819	0.7242824534759174
+progressors_one_per_patient	3	20	Mutual exclusivity	APC	FBXW7	0.6424292820057327	0.7511919324801323
+progressors_one_per_patient	3	20	Mutual exclusivity	FBXW7	TP53	0.6574306382604513	0.7511919324801323
+progressors_one_per_patient	3	20	Mutual exclusivity	RNF43	TP53	0.6574306382604513	0.7511919324801323
+progressors_one_per_patient	3	20	Mutual exclusivity	EPHA7	RNF43	0.7192410499248388	0.8016788916154389
+progressors_one_per_patient	3	20	Mutual exclusivity	FBXW7	LRP1B	0.7192410499248388	0.8016788916154389
+progressors_one_per_patient	3	20	Mutual exclusivity	FBXW7	PIK3CA	0.7192410499248388	0.8016788916154389
+progressors_one_per_patient	3	20	Mutual exclusivity	LRP1B	RNF43	0.7192410499248388	0.8016788916154389
+progressors_one_per_patient	3	20	Mutual exclusivity	PIK3CA	RNF43	0.7192410499248388	0.8016788916154389
+progressors_one_per_patient	3	20	Mutual exclusivity	FAT4	SMAD4	0.7504021549184262	0.8020217888564095
+progressors_one_per_patient	3	20	Mutual exclusivity	APC	KRAS	0.7889472497542884	0.8057431579793912
+progressors_one_per_patient	3	20	Mutual exclusivity	APC	PIK3CA	0.7935794837900123	0.8080534150355518
+progressors_one_per_patient	3	20	Mutual exclusivity	FBXW7	KRAS	0.8322087752086722	0.8844686813633645
+progressors_one_per_patient	3	20	Mutual exclusivity	EPHA7	TP53	0.836907082179497	0.8873614785873625
+progressors_one_per_patient	3	20	Mutual exclusivity	FAT4	LRP1B	0.9137716066205906	0.8969254980209168
+progressors_one_per_patient	3	20	Mutual exclusivity	LRP1B	SMAD4	0.9137716066205906	0.8969254980209168
+progressors_one_per_patient	3	20	Mutual exclusivity	PIK3CA	SMAD4	0.9137716066205906	0.8969254980209168
+progressors_one_per_patient	3	20	Mutual exclusivity	FAT4	RNF43	0.9645803038421361	0.9302851567079544
+progressors_one_per_patient	3	20	Mutual exclusivity	LRP1B	PIK3CA	0.9735544522270231	0.9594173162138107
+progressors_one_per_patient	3	20	Mutual exclusivity	FAT4	PIK3CA	0.9867314549535521	0.9699024804914392
+progressors_precursors	3	16	Co-occurrence	APC	FBXW7	0.4499111600342399	0.8090551167190492
+progressors_precursors	3	16	Co-occurrence	APC	KRAS	0.5795077831460503	0.8090551167190492
+progressors_precursors	3	16	Co-occurrence	FBXW7	KRAS	0.1289318054776324	0.8090551167190492
+progressors_precursors	3	16	Co-occurrence	FBXW7	TP53	0.5164056239209002	0.8090551167190492
+progressors_precursors	3	16	Co-occurrence	KRAS	RNF43	0.7503727033653029	0.8090551167190492
+progressors_precursors	3	16	Co-occurrence	LRP1B	RNF43	0.5056731094574152	0.8090551167190492
+progressors_precursors	3	16	Co-occurrence	LRP1B	TP53	0.5164056239209002	0.8090551167190492
+progressors_precursors	3	16	Co-occurrence	RNF43	TP53	0.5164056239209002	0.8090551167190492
+progressors_precursors	3	16	Co-occurrence	APC	TP53	0.7787895270371163	0.8581339036141239
+progressors_precursors	3	16	Co-occurrence	KRAS	TP53	0.879565222544187	0.8832012192737227
+progressors_precursors	3	16	Co-occurrence	APC	LRP1B	1	1
+progressors_precursors	3	16	Co-occurrence	APC	RNF43	1	1
+progressors_precursors	3	16	Co-occurrence	FBXW7	LRP1B	1	1
+progressors_precursors	3	16	Co-occurrence	FBXW7	RNF43	1	1
+progressors_precursors	3	16	Co-occurrence	KRAS	LRP1B	1	1
+progressors_precursors	3	16	Mutual exclusivity	APC	FBXW7	0.8237113428346675	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	APC	KRAS	0.680332558182982	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	APC	LRP1B	0.20017968043479675	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	APC	RNF43	0.20017968043479675	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	APC	TP53	0.45165201163742275	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	FBXW7	KRAS	0.969027291075844	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	FBXW7	LRP1B	0.4943268905425849	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	FBXW7	RNF43	0.4943268905425849	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	FBXW7	TP53	0.7730899323823738	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	KRAS	LRP1B	0.2496272966346971	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	KRAS	RNF43	0.6225863764743903	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	KRAS	TP53	0.32644153150376065	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	LRP1B	RNF43	0.8571202425316709	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	LRP1B	TP53	0.7730899323823738	0.9676515193846238
+progressors_precursors	3	16	Mutual exclusivity	RNF43	TP53	0.7730899323823738	0.9676515193846238

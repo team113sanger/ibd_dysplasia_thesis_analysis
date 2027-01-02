@@ -1,0 +1,4 @@
+cohort	min_samples	n_samples	test	gene1	gene2	p_value	q_value
+one_per_patient	3	43	Mutual exclusivity	APC	RNF43	0.0054128779257113825	0.03903240465912622
+progressors_follow_ups	3	18	Mutual exclusivity	KRAS	TP53	0.012696622466601743	0.09138707808102614
+progressors_one_per_patient	3	20	Mutual exclusivity	KRAS	TP53	0.055285801783878465	0.49138189585944014

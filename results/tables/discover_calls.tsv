@@ -1,0 +1,3 @@
+cohort	test	gene1	gene2	called_at	p_value	q_value
+one_per_patient	Mutual exclusivity	APC	RNF43	2-6	0.005412878	0.0390324
+progressors_follow_ups	Mutual exclusivity	KRAS	TP53	2-6	0.01269662	0.09138708

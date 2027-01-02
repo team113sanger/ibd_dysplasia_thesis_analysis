@@ -14,7 +14,11 @@
 #     in the 3235 project, path set by DISCOVER_DIR
 #
 # Outputs
-#   results/tables/discover_interactions.tsv  one row per significant pair
+#   results/tables/discover_calls.tsv         the findings: significant pairs from
+#     the runs that fitted, one row per cohort x test x pair, with the thresholds
+#     the call holds at
+#   results/tables/discover_interactions.tsv  every pair the logs list, the broken
+#     min2 run included (qc_pass marks it)
 #   results/tables/discover_runs.tsv          one row per cohort x threshold
 
 library(readr)
@@ -124,5 +128,22 @@ pairs <- pairs |>
 cat("\nSignificant pairs in runs that passed QC:\n")
 print(as.data.frame(filter(pairs, qc_pass)), row.names = FALSE)
 
+# The findings on their own: DISCOVER's calls, from the runs that fitted. One
+# row per pair. p and q are at min_samples 3, the threshold the figures use;
+# called_at gives the thresholds the call holds at, and the q at each is in
+# discover_interactions.tsv.
+calls <- pairs |>
+  filter(qc_pass) |>
+  group_by(cohort, test, gene1, gene2) |>
+  summarise(called_at = paste(range(min_samples), collapse = "-"),
+            p_value   = unique(p_value),
+            q_value   = q_value[min_samples == 3],
+            .groups = "drop") |>
+  arrange(q_value)
+stopifnot(nrow(calls) > 0, !anyNA(calls$q_value))
+
+cat("\nCalls:\n"); print(as.data.frame(calls), row.names = FALSE)
+
 write_tsv(runs, "results/tables/discover_runs.tsv")
 write_tsv(pairs, "results/tables/discover_interactions.tsv")
+write_tsv(calls, "results/tables/discover_calls.tsv")
