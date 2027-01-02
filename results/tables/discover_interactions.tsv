@@ -1,4 +1,12 @@
 cohort	min_samples	test	gene1	gene2	p_value	q_value	qc_pass
+one_per_patient	6	Mutual exclusivity	APC	RNF43	0.005412878	0.0390324	TRUE
+progressors_follow_ups	6	Mutual exclusivity	KRAS	TP53	0.01269662	0.07687226	TRUE
+one_per_patient	5	Mutual exclusivity	APC	RNF43	0.005412878	0.0390324	TRUE
+progressors_follow_ups	5	Mutual exclusivity	KRAS	TP53	0.01269662	0.09138708	TRUE
+one_per_patient	4	Mutual exclusivity	APC	RNF43	0.005412878	0.0390324	TRUE
+progressors_follow_ups	4	Mutual exclusivity	KRAS	TP53	0.01269662	0.09138708	TRUE
+one_per_patient	3	Mutual exclusivity	APC	RNF43	0.005412878	0.0390324	TRUE
+progressors_follow_ups	3	Mutual exclusivity	KRAS	TP53	0.01269662	0.09138708	TRUE
 one_per_patient	2	Co-occurrence	COL22A1	TNXB	0.005990579	0.1974732	FALSE
 one_per_patient	2	Co-occurrence	CACNA1I	PCDH15	0.006716876	0.1974732	FALSE
 one_per_patient	2	Co-occurrence	PDE1C	SLC8A1	0.006716876	0.1974732	FALSE
@@ -24999,12 +25007,4 @@ one_per_patient	2	Co-occurrence	KDM1B	MBTPS1	0.347597894	0.1974732	FALSE
 one_per_patient	2	Co-occurrence	KDM1B	MCPH1	0.347597894	0.1974732	FALSE
 one_per_patient	2	Co-occurrence	KDM1B	MICAL3	0.347597894	0.1974732	FALSE
 one_per_patient	2	Mutual exclusivity	APC	RNF43	0.005412878	0.0390324	TRUE
-one_per_patient	3	Mutual exclusivity	APC	RNF43	0.005412878	0.0390324	TRUE
-one_per_patient	4	Mutual exclusivity	APC	RNF43	0.005412878	0.0390324	TRUE
-one_per_patient	5	Mutual exclusivity	APC	RNF43	0.005412878	0.0390324	TRUE
-one_per_patient	6	Mutual exclusivity	APC	RNF43	0.005412878	0.0390324	TRUE
 progressors_follow_ups	2	Mutual exclusivity	KRAS	TP53	0.01269662	0.09138708	TRUE
-progressors_follow_ups	3	Mutual exclusivity	KRAS	TP53	0.01269662	0.09138708	TRUE
-progressors_follow_ups	4	Mutual exclusivity	KRAS	TP53	0.01269662	0.09138708	TRUE
-progressors_follow_ups	5	Mutual exclusivity	KRAS	TP53	0.01269662	0.09138708	TRUE
-progressors_follow_ups	6	Mutual exclusivity	KRAS	TP53	0.01269662	0.07687226	TRUE

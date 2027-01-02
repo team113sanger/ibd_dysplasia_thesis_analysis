@@ -123,7 +123,9 @@ pairs <- pairs |>
   select(cohort, min_samples, test, gene1 = a, gene2 = b, p_value, q_value) |>
   left_join(select(runs, cohort, min_samples, test, qc_pass),
             by = c("cohort", "min_samples", "test")) |>
-  arrange(test, cohort, min_samples, q_value)
+  # highest threshold first: the min2 runs are 25,000 of the rows and one of
+  # them did not fit
+  arrange(desc(min_samples), test, cohort, q_value)
 
 cat("\nSignificant pairs in runs that passed QC:\n")
 print(as.data.frame(filter(pairs, qc_pass)), row.names = FALSE)
