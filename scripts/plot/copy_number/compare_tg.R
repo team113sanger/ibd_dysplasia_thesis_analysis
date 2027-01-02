@@ -79,7 +79,7 @@ tidy_our_calls <- melt(cnv_calls, id.vars = "bin") |>
 
 # Freq data
 freq_tg  <- make_freq_df(tidy_tg_calls,  gain_states = c("1", "2"),  loss_states = c("-1", "-2"))
-freq_our <- make_freq_df(tidy_our_calls, gain_states = c("1"),        loss_states = c("2"))
+freq_our <- make_freq_df(tidy_our_calls, gain_states = c("1", "5"),  loss_states = c("2", "4"))
 
 # Plots
 p_tg  <- freq_plot(freq_tg,  tg_bin_sizes,  "TG Discovery Cohort")

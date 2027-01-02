@@ -50,8 +50,10 @@ pp <- ggplot(data = precursor_calls) +
   geom_vline(xintercept = chrom_sizes$V3[1:22] / bin_size, color = "gray80", size = 0.3) +
   facet_wrap(~group, scales = "free_y", ncol = 1) +
   scale_fill_manual(
-    values = c("0" = "white", "1" = "palevioletred2", "2" = "skyblue2", "3" = "mediumaquamarine"),
-    labels = c("0" = "No change", "2" = "Loss", "1" = "Gain", "3" = "cn-LOH"),
+    values = c("0" = "white", "1" = "palevioletred2", "5" = "#7A0D2E",
+               "2" = "skyblue2", "4" = "#0D3566", "3" = "mediumaquamarine"),
+    labels = c("0" = "No change", "1" = "Gain", "5" = "Amplification",
+               "2" = "Loss", "4" = "Homozygous deletion", "3" = "cn-LOH"),
     guide = guide_legend(
       override.aes = list(color = "black", size = 0.5),
     )
@@ -87,8 +89,10 @@ pf <- ggplot(data = follow_up_calls) +
   geom_vline(xintercept = chrom_sizes$V3[1:22] / bin_size, color = "gray80", size = 0.3) +
   facet_wrap(~group, scales = "free_y", ncol = 1) +
   scale_fill_manual(
-    values = c("0" = "white", "1" = "palevioletred2", "2" = "skyblue2", "3" = "mediumaquamarine"),
-    labels = c("0" = "No change", "2" = "Loss", "1" = "Gain", "3" = "cn-LOH"),
+    values = c("0" = "white", "1" = "palevioletred2", "5" = "#7A0D2E",
+               "2" = "skyblue2", "4" = "#0D3566", "3" = "mediumaquamarine"),
+    labels = c("0" = "No change", "1" = "Gain", "5" = "Amplification",
+               "2" = "Loss", "4" = "Homozygous deletion", "3" = "cn-LOH"),
     guide = guide_legend(
       override.aes = list(color = "black", size = 0.5),
     )

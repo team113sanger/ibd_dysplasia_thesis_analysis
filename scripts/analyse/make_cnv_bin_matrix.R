@@ -1,5 +1,7 @@
 # Build a 100 kb bin x sample copy-number matrix for the one-per-patient-per-timepoint samples
-# States: 0 = no change, 1 = gain, 2 = loss, 3 = cn-LOH
+# States: 0 = no change, 1 = gain, 2 = loss, 3 = cn-LOH,
+#         4 = homozygous deletion (total CN 0), 5 = amplification
+#         (total CN >= 2x the sample's ploidy)
 # Output: results/copy_number/cnv_all_calls.txt (read by plot/copy_number/cn_heatmap_all.R, compare_tg.R and the manuscript Fig 3/5 scripts)
 
 library(readr)
@@ -60,34 +62,32 @@ for (i in 1:nrow(segments)) {
   }
 }
 
-for (i in 1:length(sample_list)) {
-  # Initialize vectors for gains and losses
-  gain_temp <- vector()
-  loss_temp <- vector()
-  loh_temp <- vector()
+# One state per segment, so nothing depends on the order states are written
+# in. The extremes are split off because a homozygous deletion is not a
+# one-copy loss and an amplification is not a one-copy gain, and a
+# categorical matrix otherwise draws each pair alike.
+segments <- segments |>
+  mutate(
+    total_cn = nMajor + nMinor,
+    state = case_when(
+      CN == "cn-LOH"                        ~ 3L,
+      CN == "loss" & total_cn == 0          ~ 4L,
+      CN == "loss"                          ~ 2L,
+      CN == "gain" & total_cn >= 2 * Ploidy ~ 5L,
+      CN == "gain"                          ~ 1L,
+      TRUE                                  ~ 0L
+    )
+  )
 
-  # Filter the segments for the current sample
-  sample_segments <- segments[segments$Sample == sample_list[i], ]
-
-  # Loop through each row of the filtered sample segments
-  for (j in 1:nrow(sample_segments)) {
-    # Check the CN status for the current segment
-    if (sample_segments$CN[j] == "gain") {
-      # Add bins for gain
-      gain_temp <- c(gain_temp, bins_of(sample_segments$startcumpos[j], sample_segments$endcumpos[j]))
-    } else if (sample_segments$CN[j] == "loss") {
-      # Add bins for loss
-      loss_temp <- c(loss_temp, bins_of(sample_segments$startcumpos[j], sample_segments$endcumpos[j]))
-    } else if (sample_segments$CN[j] == "cn-LOH") {
-      loh_temp <- c(loh_temp, bins_of(sample_segments$startcumpos[j], sample_segments$endcumpos[j]))
-    }
+for (i in seq_along(sample_list)) {
+  sample_segments <- segments[segments$Sample == sample_list[i] & segments$state > 0, ]
+  for (j in seq_len(nrow(sample_segments))) {
+    b <- bins_of(sample_segments$startcumpos[j], sample_segments$endcumpos[j])
+    if (length(b)) cnv_calls[b, sample_list[i]] <- sample_segments$state[j]
   }
-
-  # Update the cnv_calls matrix for the current sample
-  cnv_calls[unique(gain_temp), sample_list[i]] <- 1
-  cnv_calls[unique(loss_temp), sample_list[i]] <- 2
-  cnv_calls[unique(loh_temp), sample_list[i]] <- 3
 }
+
+print(table(state = as.vector(cnv_calls[1:28751, ])))
 
 cnv_calls_1 <- cnv_calls[1:28751, ]
 
