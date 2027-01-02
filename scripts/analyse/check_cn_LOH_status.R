@@ -14,6 +14,7 @@
 #     the minor copy number is 0.
 #   data/copy_number/genes_to_check.tsv  the gene list and GRCh38 spans given
 #     to that script, from the Ensembl 113 GFF3.
+#   metadata/metadata.tsv  sample metadata (patient_id without the x suffix)
 #   metadata/rescources/cancerGeneList.tsv  OncoKB, for oncokb_role
 #   data/variants/7100_3235-filtered_mutations_matched_allTum_keepPA.maf
 #
@@ -26,7 +27,9 @@ library(dplyr)
 samples <- read_tsv("metadata/sample_lists/all_one_ppat.list", show_col_types = FALSE) |>
   pull(sanger_dna_id)
 
-meta <- read_tsv("metadata/final_metadata_qc_pass.tsv", show_col_types = FALSE) |>
+# metadata.tsv, not final_metadata_qc_pass.tsv: the latter keeps the "x" lesion
+# suffix on patient_id for second independent lesions, which joins to nothing
+meta <- read_tsv("metadata/metadata.tsv", show_col_types = FALSE) |>
   select(sample = sanger_dna_id, study_id, patient_id, group, precursor_or_follow_up)
 
 gene_spans <- read_tsv("data/copy_number/genes_to_check.tsv", show_col_types = FALSE,
