@@ -9,6 +9,16 @@ non_progressors_follow_ups	5	3	Mutual exclusivity	3	1	0	TRUE	0	TRUE
 non_progressors_follow_ups	5	3	Co-occurrence	3	1	0	TRUE	0	TRUE
 non_progressors_follow_ups	6	2	Mutual exclusivity	1	1	0	TRUE	0	TRUE
 non_progressors_follow_ups	6	2	Co-occurrence	1	0.9248049	0	TRUE	0	TRUE
+non_progressors_one_per_patient	2	67	Mutual exclusivity	2211	1	0	TRUE	0	TRUE
+non_progressors_one_per_patient	2	67	Co-occurrence	2211	1	0	TRUE	0	TRUE
+non_progressors_one_per_patient	3	15	Mutual exclusivity	105	0.9839331	0	TRUE	0	TRUE
+non_progressors_one_per_patient	3	15	Co-occurrence	105	1	0	TRUE	0	TRUE
+non_progressors_one_per_patient	4	4	Mutual exclusivity	6	1	0	TRUE	0	TRUE
+non_progressors_one_per_patient	4	4	Co-occurrence	6	0.8574149	0	TRUE	0	TRUE
+non_progressors_one_per_patient	5	3	Mutual exclusivity	3	1	0	TRUE	0	TRUE
+non_progressors_one_per_patient	5	3	Co-occurrence	3	0.939534	0	TRUE	0	TRUE
+non_progressors_one_per_patient	6	2	Mutual exclusivity	1	1	0	TRUE	0	TRUE
+non_progressors_one_per_patient	6	2	Co-occurrence	1	0.997287	0	TRUE	0	TRUE
 non_progressors_precursors	2	80	Mutual exclusivity	3160	1	0	TRUE	0	TRUE
 non_progressors_precursors	2	80	Co-occurrence	3160	0.9849957	0	TRUE	0	TRUE
 non_progressors_precursors	3	9	Mutual exclusivity	36	0.9782459	0	TRUE	0	TRUE
@@ -39,16 +49,16 @@ progressors_follow_ups	5	8	Mutual exclusivity	28	0.9911327	1	TRUE	1	TRUE
 progressors_follow_ups	5	8	Co-occurrence	28	1	0	TRUE	0	TRUE
 progressors_follow_ups	6	5	Mutual exclusivity	10	0.9466494	1	TRUE	1	TRUE
 progressors_follow_ups	6	5	Co-occurrence	10	1	0	TRUE	0	TRUE
-progressors_per_patient	2	398	Mutual exclusivity	79003	0.9835	0	TRUE	0	TRUE
-progressors_per_patient	2	398	Co-occurrence	79003	1	0	TRUE	0	TRUE
-progressors_per_patient	3	67	Mutual exclusivity	2211	0.9269942	0	TRUE	0	TRUE
-progressors_per_patient	3	67	Co-occurrence	2211	1	0	TRUE	0	TRUE
-progressors_per_patient	4	29	Mutual exclusivity	406	0.9208728	0	TRUE	0	TRUE
-progressors_per_patient	4	29	Co-occurrence	406	1	0	TRUE	0	TRUE
-progressors_per_patient	5	10	Mutual exclusivity	45	1	0	TRUE	0	TRUE
-progressors_per_patient	5	10	Co-occurrence	45	0.9733064	0	TRUE	0	TRUE
-progressors_per_patient	6	5	Mutual exclusivity	10	0.9561101	0	TRUE	0	TRUE
-progressors_per_patient	6	5	Co-occurrence	10	1	0	TRUE	0	TRUE
+progressors_one_per_patient	2	310	Mutual exclusivity	47895	0.9538873	0	TRUE	0	TRUE
+progressors_one_per_patient	2	310	Co-occurrence	47895	1	0	TRUE	0	TRUE
+progressors_one_per_patient	3	49	Mutual exclusivity	1176	0.8902176	0	TRUE	0	TRUE
+progressors_one_per_patient	3	49	Co-occurrence	1176	1	0	TRUE	0	TRUE
+progressors_one_per_patient	4	20	Mutual exclusivity	190	0.9366597	0	TRUE	0	TRUE
+progressors_one_per_patient	4	20	Co-occurrence	190	1	0	TRUE	0	TRUE
+progressors_one_per_patient	5	8	Mutual exclusivity	28	0.9844436	0	TRUE	0	TRUE
+progressors_one_per_patient	5	8	Co-occurrence	28	1	0	TRUE	0	TRUE
+progressors_one_per_patient	6	5	Mutual exclusivity	10	0.9605173	0	TRUE	0	TRUE
+progressors_one_per_patient	6	5	Co-occurrence	10	1	0	TRUE	0	TRUE
 progressors_precursors	2	87	Mutual exclusivity	3741	1	0	TRUE	0	TRUE
 progressors_precursors	2	87	Co-occurrence	3741	0.9744828	0	TRUE	0	TRUE
 progressors_precursors	3	17	Mutual exclusivity	136	1	0	TRUE	0	TRUE

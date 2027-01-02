@@ -7,12 +7,12 @@
 # Only the min3 runs: min3 is the threshold the figures use, and the min2 runs
 # fail to fit (discover_runs.tsv, qc_pass).
 #
-# One cohort here was not in the DISCOVER release:
-#   progressors_one_per_patient  the progressors in one_per_patient (their
-#     follow-up, or the precursor where a patient has only one sample): the
-#     one_per_patient matrix with its non-progressor columns removed. The
-#     release's progressors_per_patient run pools each patient's samples,
-#     which counts mutations from two lesions as co-occurring in one.
+# progressors_one_per_patient (the progressors in one_per_patient: their
+# follow-up, or the precursor where a patient has only one sample) has its own
+# DISCOVER run; its matrix is checked here against the one_per_patient matrix
+# with the non-progressor columns removed. The progressors_per_patient run
+# pools each patient's samples, which counts mutations from two lesions as
+# co-occurring in one.
 #
 # Run with R 4.4.0 and the discover package (0.9.4) from the user library:
 #   /software/isg/languages/R/4.4.0/exec/bin/Rscript --vanilla \
@@ -74,21 +74,22 @@ all_pairs <- function(m, cohort) {
 
 matrices <- setNames(map(cohorts, read_matrix), cohorts)
 
-# progressors_one_per_patient: genes no progressor carries are dropped, as a
-# matrix built from these samples' own mutations would not have them
+# The progressors_one_per_patient run must be the one_per_patient matrix with
+# the non-progressor columns removed (genes no progressor carries dropped),
+# and its follow-ups the progressors_follow_ups samples with the same mutations
 metadata <- read_tsv("metadata/metadata.tsv", show_col_types = FALSE)
 opp <- matrices$one_per_patient
 prog <- metadata$sanger_dna_id[metadata$group == "Progressor"]
 m_p <- opp[, colnames(opp) %in% prog, drop = FALSE]
 m_p <- m_p[rowSums(m_p) > 0, , drop = FALSE]
-# Its follow-ups must be exactly the progressors_follow_ups samples, with the
-# same mutations
+run_p <- matrices$progressors_one_per_patient
 fu <- matrices$progressors_follow_ups
 shared <- intersect(colnames(m_p), colnames(fu))
 stopifnot(ncol(m_p) == 20, setequal(shared, colnames(fu)),
           identical(fu[rownames(fu)[rowSums(fu) > 0], shared],
-                    m_p[rownames(fu)[rowSums(fu) > 0], shared]))
-matrices$progressors_one_per_patient <- m_p
+                    m_p[rownames(fu)[rowSums(fu) > 0], shared]),
+          identical(run_p[sort(rownames(run_p)), sort(colnames(run_p))],
+                    m_p[sort(rownames(m_p)), sort(colnames(m_p))]))
 
 pairs <- imap_dfr(matrices, all_pairs) |>
   arrange(cohort, test, q_value)
