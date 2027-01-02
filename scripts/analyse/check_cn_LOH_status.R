@@ -19,7 +19,11 @@
 #   data/variants/7100_3235-filtered_mutations_matched_allTum_keepPA.maf
 #
 # Output
-#   results/tables/cn_LOH_status.tsv
+#   results/tables/cn_LOH_status.tsv            all 17 genes, for work here
+#   results/tables/cn_LOH_status_figures.tsv    the 14 without the OncoKB
+#     oncogenes, copied verbatim into ibd_manuscript_figures/data/copy_number/
+#     as cn_LOH_status.tsv. Cut here rather than on copy, so the figures repo
+#     never has to remember to apply it.
 
 library(readr)
 library(dplyr)
@@ -86,6 +90,13 @@ gene_status <- meta |>
          nMajor, nMinor, ploidy, overlap, difficult_frac)
 
 write_tsv(gene_status, "results/tables/cn_LOH_status.tsv")
+
+# LOH at a gain-of-function gene is allelic imbalance, not a second hit
+for_figures <- filter(gene_status, oncokb_role != "Oncogene")
+stopifnot(setequal(setdiff(gene_status$gene, for_figures$gene),
+                   c("KRAS", "PIK3CA", "GNAS")),
+          !any(grepl("x$", for_figures$patient_id)))
+write_tsv(for_figures, "results/tables/cn_LOH_status_figures.tsv")
 
 cat("samples:", n_distinct(gene_status$sample),
     " genes:", n_distinct(gene_status$gene),
