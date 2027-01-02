@@ -29,7 +29,22 @@ segments <- segments |>
 
 # Prep
 bin_size <- 100000
-filter_size <- 1000000
+
+# A bin belongs to the segment covering its midpoint. Bin k spans
+# ((k-1)*bin_size, k*bin_size], midpoint (k-0.5)*bin_size. Segments tile the
+# genome, so each bin gets exactly one segment and adjacent segments never
+# overlap; taking every bin a segment touches would give each boundary to two
+# segments, and the later state would overwrite the earlier.
+#
+# A segment that covers no bin midpoint gets no bin: 499 of the 3,085
+# non-neutral autosomal segments, median 18 kb, 0.44% of the genome. Sub-bin
+# events are not representable at this resolution, and inflating them to a
+# whole bin is worse. No segment-size filter is applied beyond that.
+bins_of <- function(start, end) {
+  lo <- ceiling(start / bin_size + 0.5)
+  hi <- floor(end / bin_size + 0.5)
+  if (hi < lo) integer(0) else lo:hi
+}
 
 cnv_calls <- array(data = 0, dim = c((chrom_sizes[24, 3] / bin_size) + 1, length(sample_list)))
 colnames(cnv_calls) <- unique(sample_list)
@@ -59,12 +74,12 @@ for (i in 1:length(sample_list)) {
     # Check the CN status for the current segment
     if (sample_segments$CN[j] == "gain") {
       # Add bins for gain
-      gain_temp <- c(gain_temp, floor(sample_segments$startcumpos[j] / bin_size):(floor(sample_segments$endcumpos[j] / bin_size) + 1))
+      gain_temp <- c(gain_temp, bins_of(sample_segments$startcumpos[j], sample_segments$endcumpos[j]))
     } else if (sample_segments$CN[j] == "loss") {
       # Add bins for loss
-      loss_temp <- c(loss_temp, floor(sample_segments$startcumpos[j] / bin_size):(floor(sample_segments$endcumpos[j] / bin_size) + 1))
+      loss_temp <- c(loss_temp, bins_of(sample_segments$startcumpos[j], sample_segments$endcumpos[j]))
     } else if (sample_segments$CN[j] == "cn-LOH") {
-      loh_temp <- c(loh_temp, floor(sample_segments$startcumpos[j] / bin_size):(floor(sample_segments$endcumpos[j] / bin_size) + 1))
+      loh_temp <- c(loh_temp, bins_of(sample_segments$startcumpos[j], sample_segments$endcumpos[j]))
     }
   }
 
